@@ -793,15 +793,23 @@
        650,
        1050
       ],
-      "price": 769,
+      "price": 763,
       "airlines": [
        "Korean Air"
       ],
       "logo": "https://www.gstatic.com/flights/airline_logos/70px/KE.png",
       "stops": 1,
-      "duration": 1075,
+      "duration": 1810,
       "depart_time": "2027-02-18 20:55",
-      "arrive_time": "2027-02-19 22:50",
+      "arrive_time": "2027-02-20 11:05",
+      "layovers": [
+       {
+        "id": "ICN",
+        "name": "Gimpo International Airport",
+        "duration": 970,
+        "overnight": false
+       }
+      ],
       "legs": [
        {
         "from": "AMS",
@@ -810,13 +818,13 @@
         "airline": "Korean Air"
        },
        {
-        "from": "ICN",
+        "from": "GMP",
         "to": "HND",
-        "flight": "KE 751",
+        "flight": "KE 2101",
         "airline": "Korean Air"
        }
       ],
-      "checked": "2026-10-23T07:04:44+00:00",
+      "checked": "2026-11-01T13:16:41+00:00",
       "return_date": "2027-03-04"
      },
      "2027-02-25": {
@@ -6291,7 +6299,7 @@
    }
   }
  },
- "updated": "2026-11-01T01:34:46+00:00",
+ "updated": "2026-11-01T13:16:41+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
