@@ -751,15 +751,23 @@
        650,
        1050
       ],
-      "price": 769,
+      "price": 866,
       "airlines": [
        "Korean Air"
       ],
       "logo": "https://www.gstatic.com/flights/airline_logos/70px/KE.png",
       "stops": 1,
-      "duration": 1075,
+      "duration": 990,
       "depart_time": "2027-02-11 20:55",
-      "arrive_time": "2027-02-12 22:50",
+      "arrive_time": "2027-02-12 21:25",
+      "layovers": [
+       {
+        "id": "ICN",
+        "name": "Incheon International Airport",
+        "duration": 125,
+        "overnight": false
+       }
+      ],
       "legs": [
        {
         "from": "AMS",
@@ -769,12 +777,12 @@
        },
        {
         "from": "ICN",
-        "to": "HND",
-        "flight": "KE 751",
+        "to": "NRT",
+        "flight": "KE 705",
         "airline": "Korean Air"
        }
       ],
-      "checked": "2026-10-23T07:04:44+00:00",
+      "checked": "2026-11-01T01:34:46+00:00",
       "return_date": "2027-02-25"
      },
      "2027-02-18": {
@@ -6283,7 +6291,7 @@
    }
   }
  },
- "updated": "2026-10-31T13:15:50+00:00",
+ "updated": "2026-11-01T01:34:46+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
