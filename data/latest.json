@@ -874,30 +874,38 @@
       "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA0KAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMy0xOCgBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIAXABmAEB&tfu=EgIIAQ",
       "level": null,
       "typical": null,
-      "price": 882,
+      "price": 767,
       "airlines": [
-       "China Eastern"
+       "Air India"
       ],
-      "logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
       "stops": 1,
-      "duration": 1010,
-      "depart_time": "2027-03-04 20:00",
-      "arrive_time": "2027-03-05 20:50",
+      "duration": 1520,
+      "depart_time": "2027-03-04 20:35",
+      "arrive_time": "2027-03-06 05:55",
+      "layovers": [
+       {
+        "id": "DEL",
+        "name": "Indira Gandhi International Airport",
+        "duration": 540,
+        "overnight": false
+       }
+      ],
       "legs": [
        {
         "from": "AMS",
-        "to": "PVG",
-        "flight": "MU 772",
-        "airline": "China Eastern"
+        "to": "DEL",
+        "flight": "AI 156",
+        "airline": "Air India"
        },
        {
-        "from": "PVG",
+        "from": "DEL",
         "to": "HND",
-        "flight": "MU 575",
-        "airline": "China Eastern"
+        "flight": "AI 358",
+        "airline": "Air India"
        }
       ],
-      "checked": "2026-10-23T13:00:44+00:00",
+      "checked": "2026-11-02T13:36:08+00:00",
       "return_date": "2027-03-18"
      },
      "2027-03-11": {
@@ -6307,7 +6315,7 @@
    }
   }
  },
- "updated": "2026-11-02T01:34:45+00:00",
+ "updated": "2026-11-02T13:36:08+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
