@@ -844,6 +844,14 @@
       "duration": 1075,
       "depart_time": "2027-02-25 20:55",
       "arrive_time": "2027-02-26 22:50",
+      "layovers": [
+       {
+        "id": "ICN",
+        "name": "Incheon International Airport",
+        "duration": 230,
+        "overnight": false
+       }
+      ],
       "legs": [
        {
         "from": "AMS",
@@ -858,7 +866,7 @@
         "airline": "Korean Air"
        }
       ],
-      "checked": "2026-10-23T13:00:44+00:00",
+      "checked": "2026-11-02T01:34:45+00:00",
       "return_date": "2027-03-11"
      },
      "2027-03-04": {
@@ -6299,7 +6307,7 @@
    }
   }
  },
- "updated": "2026-11-01T13:16:41+00:00",
+ "updated": "2026-11-02T01:34:45+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
