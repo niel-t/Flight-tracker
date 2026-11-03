@@ -958,7 +958,7 @@
        650,
        1050
       ],
-      "price": 845,
+      "price": 839,
       "airlines": [
        "Etihad"
       ],
@@ -967,6 +967,14 @@
       "duration": 1080,
       "depart_time": "2027-02-05 09:40",
       "arrive_time": "2027-02-06 11:40",
+      "layovers": [
+       {
+        "id": "AUH",
+        "name": "Zayed International Airport",
+        "duration": 100,
+        "overnight": false
+       }
+      ],
       "legs": [
        {
         "from": "AMS",
@@ -981,7 +989,7 @@
         "airline": "Etihad"
        }
       ],
-      "checked": "2026-10-23T18:58:14+00:00",
+      "checked": "2026-11-03T13:32:09+00:00",
       "return_date": "2027-02-19"
      },
      "2027-02-12": {
@@ -6323,7 +6331,7 @@
    }
   }
  },
- "updated": "2026-11-03T01:30:31+00:00",
+ "updated": "2026-11-03T13:32:09+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
