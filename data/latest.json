@@ -1026,7 +1026,7 @@
       "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTE5KAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMy0wNSgBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIAXABmAEB&tfu=EgIIAQ",
       "level": null,
       "typical": null,
-      "price": 832,
+      "price": 903,
       "airlines": [
        "China Eastern"
       ],
@@ -1035,6 +1035,14 @@
       "duration": 1010,
       "depart_time": "2027-02-19 20:00",
       "arrive_time": "2027-02-20 20:50",
+      "layovers": [
+       {
+        "id": "PVG",
+        "name": "Shanghai Pudong International Airport",
+        "duration": 205,
+        "overnight": false
+       }
+      ],
       "legs": [
        {
         "from": "AMS",
@@ -1049,7 +1057,7 @@
         "airline": "China Eastern"
        }
       ],
-      "checked": "2026-10-24T01:08:33+00:00",
+      "checked": "2026-11-04T13:35:27+00:00",
       "return_date": "2027-03-05"
      },
      "2027-02-26": {
@@ -5486,18 +5494,19 @@
      }
     },
     "cheapest": {
-     "date": "2027-04-01",
-     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA0LTAxagcIARIDQU1TagcIARIDQlJVcgcIARIDSkZLcgcIARIDRVdSGjASCjIwMjctMDQtMTFqBwgBEgNKRktqBwgBEgNFV1JyBwgBEgNBTVNyBwgBEgNCUlVAAUgBcAGYAQE&tfu=EgIIAQ",
+     "date": "2027-05-13",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA1LTEzagcIARIDQU1TagcIARIDQlJVcgcIARIDSkZLcgcIARIDRVdSGjASCjIwMjctMDUtMjNqBwgBEgNKRktqBwgBEgNFV1JyBwgBEgNBTVNyBwgBEgNCUlVAAUgBcAGYAQE&tfu=EgIIAQ",
      "level": null,
      "typical": null,
      "price": 448,
      "airlines": [
       "Scandinavian Airlines"
      ],
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/SK.png",
      "stops": 1,
-     "duration": 1325,
-     "depart_time": "2027-04-01 21:10",
-     "arrive_time": "2027-04-02 13:15",
+     "duration": 1470,
+     "depart_time": "2027-05-13 21:10",
+     "arrive_time": "2027-05-14 15:40",
      "legs": [
       {
        "from": "BRU",
@@ -5507,13 +5516,13 @@
       },
       {
        "from": "OSL",
-       "to": "EWR",
-       "flight": "SK 907",
+       "to": "JFK",
+       "flight": "SK 923",
        "airline": "Scandinavian Airlines"
       }
      ],
-     "checked": "2026-10-21T04:46:14+00:00",
-     "return_date": "2027-04-11"
+     "checked": "2026-10-22T07:07:21+00:00",
+     "return_date": "2027-05-23"
     }
    },
    "business": {
@@ -6326,7 +6335,7 @@
    }
   }
  },
- "updated": "2026-11-04T01:30:09+00:00",
+ "updated": "2026-11-04T13:35:27+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
