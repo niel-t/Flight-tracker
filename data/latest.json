@@ -1000,30 +1000,25 @@
        650,
        1050
       ],
-      "price": 939,
+      "price": 970,
       "airlines": [
-       "Etihad"
+       "KLM"
       ],
-      "logo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-      "stops": 1,
-      "duration": 1080,
-      "depart_time": "2027-02-12 09:40",
-      "arrive_time": "2027-02-13 11:40",
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+      "stops": 0,
+      "duration": 810,
+      "depart_time": "2027-02-12 14:15",
+      "arrive_time": "2027-02-13 11:45",
+      "layovers": [],
       "legs": [
        {
         "from": "AMS",
-        "to": "AUH",
-        "flight": "EY 44",
-        "airline": "Etihad"
-       },
-       {
-        "from": "AUH",
         "to": "NRT",
-        "flight": "EY 800",
-        "airline": "Etihad"
+        "flight": "KL 861",
+        "airline": "KLM"
        }
       ],
-      "checked": "2026-10-24T01:08:33+00:00",
+      "checked": "2026-11-04T01:30:09+00:00",
       "return_date": "2027-02-26"
      },
      "2027-02-19": {
@@ -6331,7 +6326,7 @@
    }
   }
  },
- "updated": "2026-11-03T13:32:09+00:00",
+ "updated": "2026-11-04T01:30:09+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
