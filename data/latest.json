@@ -1074,9 +1074,17 @@
       ],
       "logo": "https://www.gstatic.com/flights/airline_logos/70px/CZ.png",
       "stops": 1,
-      "duration": 1895,
+      "duration": 1915,
       "depart_time": "2027-02-26 21:40",
-      "arrive_time": "2027-02-28 13:15",
+      "arrive_time": "2027-02-28 13:35",
+      "layovers": [
+       {
+        "id": "CAN",
+        "name": "Guangzhou Baiyun International Airport",
+        "duration": 1010,
+        "overnight": false
+       }
+      ],
       "legs": [
        {
         "from": "AMS",
@@ -1086,12 +1094,12 @@
        },
        {
         "from": "CAN",
-        "to": "NRT",
-        "flight": "CZ 8101",
+        "to": "HND",
+        "flight": "CZ 385",
         "airline": "China Southern"
        }
       ],
-      "checked": "2026-10-24T07:00:57+00:00",
+      "checked": "2026-11-05T01:35:36+00:00",
       "return_date": "2027-03-12"
      },
      "2027-03-05": {
@@ -3804,19 +3812,19 @@
      }
     },
     "cheapest": {
-     "date": "2027-03-01",
-     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTAxKAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMy0xNSgBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIA3ABmAEB&tfu=EgIIAQ",
+     "date": "2027-02-03",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTAzKAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0xNygBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIA3ABmAEB&tfu=EgIIAQ",
      "level": null,
      "typical": null,
-     "price": 2296,
+     "price": 2305,
      "airlines": [
       "Air India"
      ],
      "logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
      "stops": 1,
      "duration": 1520,
-     "depart_time": "2027-03-01 20:35",
-     "arrive_time": "2027-03-03 05:55",
+     "depart_time": "2027-02-03 20:35",
+     "arrive_time": "2027-02-05 05:55",
      "legs": [
       {
        "from": "AMS",
@@ -3831,8 +3839,8 @@
        "airline": "Air India"
       }
      ],
-     "checked": "2026-10-21T18:59:44+00:00",
-     "return_date": "2027-03-15"
+     "checked": "2026-10-24T01:08:33+00:00",
+     "return_date": "2027-02-17"
     }
    },
    "first": {
@@ -6335,7 +6343,7 @@
    }
   }
  },
- "updated": "2026-11-04T13:35:27+00:00",
+ "updated": "2026-11-05T01:35:36+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
