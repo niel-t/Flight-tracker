@@ -1107,15 +1107,23 @@
       "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAzLTA1KAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMy0xOSgBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIAXABmAEB&tfu=EgIIAQ",
       "level": null,
       "typical": null,
-      "price": 881,
+      "price": 928,
       "airlines": [
        "China Eastern"
       ],
       "logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
       "stops": 1,
-      "duration": 1015,
+      "duration": 1010,
       "depart_time": "2027-03-05 20:00",
-      "arrive_time": "2027-03-06 20:55",
+      "arrive_time": "2027-03-06 20:50",
+      "layovers": [
+       {
+        "id": "PVG",
+        "name": "Shanghai Pudong International Airport",
+        "duration": 205,
+        "overnight": false
+       }
+      ],
       "legs": [
        {
         "from": "AMS",
@@ -1125,12 +1133,12 @@
        },
        {
         "from": "PVG",
-        "to": "NRT",
-        "flight": "MU 271",
+        "to": "HND",
+        "flight": "MU 575",
         "airline": "China Eastern"
        }
       ],
-      "checked": "2026-10-24T07:00:57+00:00",
+      "checked": "2026-11-05T13:39:31+00:00",
       "return_date": "2027-03-19"
      },
      "2027-03-12": {
@@ -4683,8 +4691,8 @@
      }
     },
     "cheapest": {
-     "date": "2027-02-02",
-     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTAyKAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0xNigBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIBHABmAEB&tfu=EgIIAQ",
+     "date": "2027-02-03",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTAzKAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0xNygBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIBHABmAEB&tfu=EgIIAQ",
      "level": "low",
      "typical": [
       8700,
@@ -4696,9 +4704,9 @@
      ],
      "logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
      "stops": 1,
-     "duration": 1595,
-     "depart_time": "2027-02-02 21:00",
-     "arrive_time": "2027-02-04 07:35",
+     "duration": 1580,
+     "depart_time": "2027-02-03 21:15",
+     "arrive_time": "2027-02-05 07:35",
      "legs": [
       {
        "from": "AMS",
@@ -4713,8 +4721,8 @@
        "airline": "British Airways"
       }
      ],
-     "checked": "2026-10-22T13:04:24+00:00",
-     "return_date": "2027-02-16"
+     "checked": "2026-10-24T01:08:33+00:00",
+     "return_date": "2027-02-17"
     }
    }
   },
@@ -5502,35 +5510,35 @@
      }
     },
     "cheapest": {
-     "date": "2027-05-13",
-     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA1LTEzagcIARIDQU1TagcIARIDQlJVcgcIARIDSkZLcgcIARIDRVdSGjASCjIwMjctMDUtMjNqBwgBEgNKRktqBwgBEgNFV1JyBwgBEgNBTVNyBwgBEgNCUlVAAUgBcAGYAQE&tfu=EgIIAQ",
+     "date": "2027-04-16",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA0LTE2agcIARIDQU1TagcIARIDQlJVcgcIARIDSkZLcgcIARIDRVdSGjASCjIwMjctMDQtMjZqBwgBEgNKRktqBwgBEgNFV1JyBwgBEgNBTVNyBwgBEgNCUlVAAUgBcAGYAQE&tfu=EgIIAQ",
      "level": null,
      "typical": null,
-     "price": 448,
+     "price": 455,
      "airlines": [
       "Scandinavian Airlines"
      ],
      "logo": "https://www.gstatic.com/flights/airline_logos/70px/SK.png",
      "stops": 1,
-     "duration": 1470,
-     "depart_time": "2027-05-13 21:10",
-     "arrive_time": "2027-05-14 15:40",
+     "duration": 675,
+     "depart_time": "2027-04-16 10:20",
+     "arrive_time": "2027-04-16 15:35",
      "legs": [
       {
        "from": "BRU",
-       "to": "OSL",
-       "flight": "SK 4746",
+       "to": "CPH",
+       "flight": "SK 594",
        "airline": "Scandinavian Airlines"
       },
       {
-       "from": "OSL",
+       "from": "CPH",
        "to": "JFK",
-       "flight": "SK 923",
+       "flight": "SK 915",
        "airline": "Scandinavian Airlines"
       }
      ],
-     "checked": "2026-10-22T07:07:21+00:00",
-     "return_date": "2027-05-23"
+     "checked": "2026-10-23T13:00:44+00:00",
+     "return_date": "2027-04-26"
     }
    },
    "business": {
@@ -6343,7 +6351,7 @@
    }
   }
  },
- "updated": "2026-11-05T01:35:36+00:00",
+ "updated": "2026-11-05T13:39:31+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
