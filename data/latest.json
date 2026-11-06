@@ -1149,7 +1149,7 @@
        660,
        1350
       ],
-      "price": 887,
+      "price": 962,
       "airlines": [
        "China Southern"
       ],
@@ -1158,6 +1158,14 @@
       "duration": 1915,
       "depart_time": "2027-03-12 21:40",
       "arrive_time": "2027-03-14 13:35",
+      "layovers": [
+       {
+        "id": "CAN",
+        "name": "Guangzhou Baiyun International Airport",
+        "duration": 1010,
+        "overnight": false
+       }
+      ],
       "legs": [
        {
         "from": "AMS",
@@ -1172,7 +1180,7 @@
         "airline": "China Southern"
        }
       ],
-      "checked": "2026-10-24T12:57:36+00:00",
+      "checked": "2026-11-06T01:38:30+00:00",
       "return_date": "2027-03-26"
      },
      "2027-02-06": {
@@ -6351,7 +6359,7 @@
    }
   }
  },
- "updated": "2026-11-05T13:39:31+00:00",
+ "updated": "2026-11-06T01:38:30+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"

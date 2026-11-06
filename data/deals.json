@@ -5,7 +5,8 @@
    "month": 0,
    "duration": "week",
    "cabin": "economy",
-   "checked": "2026-10-26T21:43:36+00:00",
+   "interest": "",
+   "checked": "2026-11-06T01:38:30+00:00",
    "source": "Google Flights (SerpApi)",
    "destinations": [
     {
@@ -13,9 +14,9 @@
      "country": "Ireland",
      "code": "DUB",
      "id": "/m/02cft",
-     "price": 64,
-     "start_date": "2026-11-30",
-     "end_date": "2026-12-07",
+     "price": 58,
+     "start_date": "2027-01-18",
+     "end_date": "2027-01-25",
      "stops": 0,
      "duration": 100,
      "airline": "Ryanair",
@@ -23,109 +24,75 @@
      "lat": 53.3498053,
      "lon": -6.2603097,
      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQv0MeqLYIcCBFKHWTvpIP3eYABuDWIZkpzBtCaWoA2_oa7Xd6SBHzrHPtk9sNrihH6Wxq3pVHcgeLd0Spy_rQhTt-d1MsjteMLdbm82A",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTMwagcIARIDQU1TGhUSCjIwMjYtMTItMDdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAyY2Z0"
-    },
-    {
-     "name": "Galway",
-     "country": "Ireland",
-     "code": "DUB",
-     "id": "/m/0m__z",
-     "price": 64,
-     "start_date": "2026-11-30",
-     "end_date": "2026-12-07",
-     "stops": 0,
-     "duration": 100,
-     "airline": "Ryanair",
-     "airline_code": "FR",
-     "lat": 53.274001,
-     "lon": -9.0512662,
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXv2Ebt1KQcGQ1oo1HYWIr3ugKNCk6PmmXSp4Ig-EWhjprWajyRMDgPfa4yYsYyK4PGt6coS9Mx_7R0O73qR4Hp0kHEA5s3Tv90iLvgA",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTMwagcIARIDQU1TGhUSCjIwMjYtMTItMDdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBtX196"
-    },
-    {
-     "name": "Kilkenny",
-     "country": "Ireland",
-     "code": "DUB",
-     "id": "/m/0m_xy",
-     "price": 64,
-     "start_date": "2026-11-30",
-     "end_date": "2026-12-07",
-     "stops": 0,
-     "duration": 100,
-     "airline": "Ryanair",
-     "airline_code": "FR",
-     "lat": 52.6549027,
-     "lon": -7.2464029,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzV9NH-URTOQNlSqdf4wESBsm2D7-Iy4cai5e-QZVB9bYUZaQ-XcR3mM5iyOVBvdikiQJ-jr-2qG2-6Rto7PEkPkVT365g25AalvrJnw",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTMwagcIARIDQU1TGhUSCjIwMjYtMTItMDdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBtX3h5"
-    },
-    {
-     "name": "Granada",
-     "country": "Spain",
-     "code": "AGP",
-     "id": "/m/09jq0",
-     "price": 67,
-     "start_date": "2027-01-16",
-     "end_date": "2027-01-22",
-     "stops": 0,
-     "duration": 185,
-     "airline": "Ryanair and Vueling",
-     "airline_code": "multi",
-     "lat": 37.1824607,
-     "lon": -3.6011676,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYEO_F7A9Cppu2iF314xuyHZ3KGLtjMzYnX1pfKb9oaaYugedtI4nvgzrACcZD8DYGHFFQc8FEjYO3SiHFOd5Io6SuBatK0Dju0HjlTg",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTE2agcIARIDQU1TGhUSCjIwMjctMDEtMjJyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5anEw"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTE4agcIARIDQU1TGhUSCjIwMjctMDEtMjVyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAyY2Z0"
     },
     {
      "name": "València",
      "country": "Spain",
      "code": "VLC",
      "id": "/m/0h3tv",
-     "price": 90,
-     "start_date": "2027-01-23",
-     "end_date": "2027-01-29",
+     "price": 88,
+     "start_date": "2027-01-18",
+     "end_date": "2027-01-24",
      "stops": 0,
-     "duration": 155,
-     "airline": "easyJet and Vueling",
-     "airline_code": "multi",
+     "duration": 150,
+     "airline": "Vueling",
+     "airline_code": "VY",
      "lat": 39.4738338,
      "lon": -0.3756348,
      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgZ_gjHrXaC67LG5tkAwE946mpzdFkUnyCiUqMLnewZhycbIUUm2TZPbiEgv11qzCvh9HgiwQoUd7-mxqd_ljxY2Nvm0MZU7WGY38_Pg",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTIzagcIARIDQU1TGhUSCjIwMjctMDEtMjlyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoM3R2"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTE4agcIARIDQU1TGhUSCjIwMjctMDEtMjRyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoM3R2"
     },
     {
      "name": "London",
      "country": "United Kingdom",
      "code": "SEN",
      "id": "/m/04jpl",
-     "price": 94,
-     "start_date": "2027-01-29",
-     "end_date": "2027-02-05",
+     "price": 93,
+     "start_date": "2027-02-14",
+     "end_date": "2027-02-23",
      "stops": 0,
-     "duration": 55,
+     "duration": 60,
      "airline": "easyJet",
      "airline_code": "U2",
      "lat": 51.5072178,
      "lon": -0.1275862,
      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9ojtKjiILCNbB-EEQloSQgf0ztJmvJqCEPJG2ZaV1mRpcm-IyFCJ6KiunnAuYyD0ah668bgM7zlmgzUjsRcEvefiOP-egq-zdFPy-eQ",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTI5agcIARIDQU1TGhUSCjIwMjctMDItMDVyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTE0agcIARIDQU1TGhUSCjIwMjctMDItMjNyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs"
     },
     {
-     "name": "Venice",
-     "country": "Italy",
-     "code": "VCE",
-     "id": "/m/07_pf",
-     "price": 99,
-     "start_date": "2027-02-04",
-     "end_date": "2027-02-10",
+     "name": "Bristol",
+     "country": "United Kingdom",
+     "code": "BRS",
+     "id": "/m/095l0",
+     "price": 95,
+     "start_date": "2027-01-01",
+     "end_date": "2027-01-10",
      "stops": 0,
-     "duration": 105,
+     "duration": 80,
      "airline": "easyJet",
      "airline_code": "U2",
-     "lat": 45.440379,
-     "lon": 12.3159547,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXybzmSZQ2U8gyRpB-ICGxEpXs7OMkl6hUVhBzpsnZAcAQ1PFDaxtZoTh0WRmQJpK5j64a_FNmZ0HLYx3hkToP1KZEM6gynSyFLAJEKw",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTA0agcIARIDQU1TGhUSCjIwMjctMDItMTByBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3X3Bm"
+     "lat": 51.454513,
+     "lon": -2.58791,
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQY2jX0qLd1cjnkb6jeCMGGLbgmGUHTGYXdlWYZDUN8-I-VVxaBTiBkmRPfSSRDDMUoKNcGBkwD2-5_3_vuJ1SOdk5JOWyvQwUjBoXgaA",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTAxagcIARIDQU1TGhUSCjIwMjctMDEtMTByBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5NWww"
+    },
+    {
+     "name": "Bath",
+     "country": "United Kingdom",
+     "code": "BRS",
+     "id": "/m/0bdg5",
+     "price": 95,
+     "start_date": "2027-01-28",
+     "end_date": "2027-02-03",
+     "stops": 0,
+     "duration": 80,
+     "airline": "easyJet",
+     "airline_code": "U2",
+     "lat": 51.3781018,
+     "lon": -2.3596827,
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3lzrLhwlll_Ff-On5cFGoNt7z6EmKpTzRFyXI2xa8Uz11HjaPasDVFpVHjVz79RpZbWnIvi_uBtHN3Uzu7kv64O5o8Y6btcyAngm7Jw",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTI4agcIARIDQU1TGhUSCjIwMjctMDItMDNyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBiZGc1"
     },
     {
      "name": "Manchester",
@@ -134,7 +101,7 @@
      "id": "/m/052bw",
      "price": 99,
      "start_date": "2027-01-01",
-     "end_date": "2027-01-08",
+     "end_date": "2027-01-09",
      "stops": 0,
      "duration": 85,
      "airline": "easyJet",
@@ -142,7 +109,24 @@
      "lat": 53.4807593,
      "lon": -2.2426305,
      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUyB-QI7_s3KKcMDZIMp7STSYjexpORme6EcVaJ6z2DXBvioPJPBMwxpz--zloc9rGtQPGoADwsG1w5inklog06vF4P4ezABhP8JyquQ",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTAxagcIARIDQU1TGhUSCjIwMjctMDEtMDhyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1MmJ3"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTAxagcIARIDQU1TGhUSCjIwMjctMDEtMDlyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1MmJ3"
+    },
+    {
+     "name": "Venice",
+     "country": "Italy",
+     "code": "VCE",
+     "id": "/m/07_pf",
+     "price": 100,
+     "start_date": "2027-02-01",
+     "end_date": "2027-02-09",
+     "stops": 0,
+     "duration": 105,
+     "airline": "easyJet",
+     "airline_code": "U2",
+     "lat": 45.440379,
+     "lon": 12.3159547,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXybzmSZQ2U8gyRpB-ICGxEpXs7OMkl6hUVhBzpsnZAcAQ1PFDaxtZoTh0WRmQJpK5j64a_FNmZ0HLYx3hkToP1KZEM6gynSyFLAJEKw",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTAxagcIARIDQU1TGhUSCjIwMjctMDItMDlyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3X3Bm"
     },
     {
      "name": "Milan",
@@ -150,8 +134,8 @@
      "code": "MXP",
      "id": "/m/0947l",
      "price": 101,
-     "start_date": "2026-11-28",
-     "end_date": "2026-12-07",
+     "start_date": "2026-12-05",
+     "end_date": "2026-12-14",
      "stops": 0,
      "duration": 100,
      "airline": "easyJet",
@@ -159,7 +143,7 @@
      "lat": 45.468503,
      "lon": 9.1824027,
      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLJv3t_EuAFFBnBY-w2C-c9ceu7OiVJaqEp8G_NYf9u57k4sPpA3_NopX-vOApDaJs988YwlgRBDRwK16i_s2ch7_p70dyJB5z27DTNg",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTI4agcIARIDQU1TGhUSCjIwMjYtMTItMDdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5NDds"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTA1agcIARIDQU1TGhUSCjIwMjYtMTItMTRyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5NDds"
     },
     {
      "name": "Prague",
@@ -167,8 +151,8 @@
      "code": "PRG",
      "id": "/m/05ywg",
      "price": 101,
-     "start_date": "2027-01-07",
-     "end_date": "2027-01-15",
+     "start_date": "2027-01-15",
+     "end_date": "2027-01-22",
      "stops": 0,
      "duration": 90,
      "airline": "easyJet",
@@ -176,14 +160,31 @@
      "lat": 50.0755381,
      "lon": 14.4378005,
      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8F-KMG3jhweqYHaJbchm3x_-Gx8NF84JQHdBk9HQAzpeisls1bZqjhKSgfefZOv22KrJ-eQiSJteGAvHjEyzs--gNU6nMx_osYLlatw",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDQU1TGhUSCjIwMjctMDEtMTVyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1eXdn"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTE1agcIARIDQU1TGhUSCjIwMjctMDEtMjJyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1eXdn"
+    },
+    {
+     "name": "Split",
+     "country": "Croatia",
+     "code": "SPU",
+     "id": "/m/01g_k3",
+     "price": 103,
+     "start_date": "2027-04-01",
+     "end_date": "2027-04-07",
+     "stops": 0,
+     "duration": 130,
+     "airline": "easyJet",
+     "airline_code": "U2",
+     "lat": 43.5147118,
+     "lon": 16.4435148,
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRm_7HtSiZ4LfqO6Zrj90tLRnl8Cg7k7Uy2bHhUQFZ49n903YsvibliOs9cvotP03sZkU1V8hbsnx8LSfAWvrkciqO3ExDdo-LMjarmKw",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTAxagcIARIDQU1TGhUSCjIwMjctMDQtMDdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxZ19rMw"
     },
     {
      "name": "Seville",
      "country": "Spain",
      "code": "SVQ",
      "id": "/m/09f3c",
-     "price": 104,
+     "price": 106,
      "start_date": "2027-01-28",
      "end_date": "2027-02-04",
      "stops": 0,
@@ -196,55 +197,21 @@
      "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTI4agcIARIDQU1TGhUSCjIwMjctMDItMDRyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5ZjNj"
     },
     {
-     "name": "Dolomites",
-     "country": "Italy",
-     "code": "VCE",
-     "id": "/m/0fccy",
-     "price": 104,
-     "start_date": "2027-01-25",
-     "end_date": "2027-02-03",
+     "name": "Palma",
+     "country": "Spain",
+     "code": "PMI",
+     "id": "/m/0jwz5",
+     "price": 106,
+     "start_date": "2027-04-05",
+     "end_date": "2027-04-12",
      "stops": 0,
-     "duration": 105,
+     "duration": 145,
      "airline": "easyJet",
      "airline_code": "U2",
-     "lat": 46.4102117,
-     "lon": 11.8440351,
-     "image": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRnQLQw66rSfxvHUjEt3fIuG-mSKry3csCI3ZgbVtrqiDQ1ZV2jrPiWkF9ZHNQEHK9lttFwExdVKYlN23u1RAP4xhxizNye5S3kIpW_aQ",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTI1agcIARIDQU1TGhUSCjIwMjctMDItMDNyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmY2N5"
-    },
-    {
-     "name": "Palermo",
-     "country": "Italy",
-     "code": "PMO",
-     "id": "/m/09pxc",
-     "price": 109,
-     "start_date": "2027-02-26",
-     "end_date": "2027-03-05",
-     "stops": 0,
-     "duration": 160,
-     "airline": "easyJet",
-     "airline_code": "U2",
-     "lat": 38.1156864,
-     "lon": 13.3614635,
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlqbgfxtP8xdbOzt1znySpczgRbRn56yKa-DlMbbFKt3RO2L1jnD8Oe9xp-A7GLFDRLle0aDPdYesE4O1j8r72KjjnAfvikk6ovoU3yg",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI2agcIARIDQU1TGhUSCjIwMjctMDMtMDVyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5cHhj"
-    },
-    {
-     "name": "Agrigento",
-     "country": "Italy",
-     "code": "PMO",
-     "id": "/m/0c8lb",
-     "price": 109,
-     "start_date": "2027-02-26",
-     "end_date": "2027-03-05",
-     "stops": 0,
-     "duration": 160,
-     "airline": "easyJet",
-     "airline_code": "U2",
-     "lat": 37.3088381,
-     "lon": 13.5857818,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-NkZ8IyrM5EiM7UqsmQYGJ_OMu2sj7jGLWmCkt09zVSNkvFsdU5dtzOPd_-MRfjdrlGwOJpY1B_hGo1RBTI0Rk-SHAzH-jB-NFHRKjg",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI2agcIARIDQU1TGhUSCjIwMjctMDMtMDVyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjOGxi"
+     "lat": 39.5726541,
+     "lon": 2.6568551,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG7waSnNK8FMBocuLKKQXKfytT-rHtXXX5xhzYMymb0uuv1dy_YR0AVdHyXmAqycGBaYx7R4NgKm4oA3LhPiTRTx1VzkI6hScRQ3bIRQ",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTA1agcIARIDQU1TGhUSCjIwMjctMDQtMTJyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBqd3o1"
     },
     {
      "name": "Nice",
@@ -252,8 +219,8 @@
      "code": "NCE",
      "id": "/m/0cp6w",
      "price": 110,
-     "start_date": "2026-12-04",
-     "end_date": "2026-12-11",
+     "start_date": "2026-12-11",
+     "end_date": "2026-12-18",
      "stops": 0,
      "duration": 120,
      "airline": "easyJet",
@@ -261,84 +228,33 @@
      "lat": 43.7101728,
      "lon": 7.2619532,
      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVrd4pIWyp53uW7opuAsZZF94y5I1TULlSoiUOgEh8dY5ztx83s0l7uejpIucv6hfZCD6_3PZoeA502bplg1X94c8pt2eL7GfT4NvsCg",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTA0agcIARIDQU1TGhUSCjIwMjYtMTItMTFyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjcDZ3"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTExagcIARIDQU1TGhUSCjIwMjYtMTItMThyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjcDZ3"
     },
     {
-     "name": "French Riviera",
-     "country": "France",
-     "code": "NCE",
-     "id": "/m/01nfv9",
-     "price": 110,
+     "name": "Geneva",
+     "country": "Switzerland",
+     "code": "GVA",
+     "id": "/m/03902",
+     "price": 114,
      "start_date": "2026-12-04",
-     "end_date": "2026-12-11",
+     "end_date": "2026-12-13",
      "stops": 0,
-     "duration": 120,
+     "duration": 90,
      "airline": "easyJet",
      "airline_code": "U2",
-     "lat": 43.2547731,
-     "lon": 6.6378577,
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHyW6LUultj_433iA84e7sii2hzrugabCrXgKdt3FRK8SQFuMZh-B4VYPZEjKd04Et8sXl92XRfx9rd101eXiGPGlnxu5U1zCG1G5JXw",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTA0agcIARIDQU1TGhUSCjIwMjYtMTItMTFyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxbmZ2OQ"
-    },
-    {
-     "name": "Naples",
-     "country": "Italy",
-     "code": "NAP",
-     "id": "/g/1233f22n",
-     "price": 119,
-     "start_date": "2026-12-11",
-     "end_date": "2026-12-17",
-     "stops": 0,
-     "duration": 145,
-     "airline": "Transavia and easyJet",
-     "airline_code": "multi",
-     "lat": 40.8517746,
-     "lon": 14.2681244,
-     "image": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQAPkK2AIwVK0k-58A3A5QRYS_uFAbj-OvJE5E5MaKprcFyAy9ZgPnz4W3bDPdcfArkjJT_m88BxAKVyVDcxBEO-_J3eZl6_VQBmx0x4w",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTExagcIARIDQU1TGhUSCjIwMjYtMTItMTdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBESoPCAMSCy9nLzEyMzNmMjJu"
-    },
-    {
-     "name": "Amalfi",
-     "country": "Italy",
-     "code": "NAP",
-     "id": "/m/0cltb",
-     "price": 119,
-     "start_date": "2026-12-11",
-     "end_date": "2026-12-17",
-     "stops": 0,
-     "duration": 145,
-     "airline": "Transavia and easyJet",
-     "airline_code": "multi",
-     "lat": 40.6338303,
-     "lon": 14.6027661,
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEk3VcLTKElzkv6nzK3bciMXM8kjUxFM7HvTElcY-RFs4UhdAn5IYdDyykLGXl5Lzsti5xoHKlcUqeDhg3Qq6YMvYykw96kdOnXLCboA",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTExagcIARIDQU1TGhUSCjIwMjYtMTItMTdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjbHRi"
-    },
-    {
-     "name": "Mallorca",
-     "country": "Spain",
-     "code": "PMI",
-     "id": "/m/0g52z",
-     "price": 122,
-     "start_date": "2027-03-29",
-     "end_date": "2027-04-07",
-     "stops": 0,
-     "duration": 145,
-     "airline": "Transavia and easyJet",
-     "airline_code": "multi",
-     "lat": 39.6952629,
-     "lon": 3.0175712,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7H6RRZ-iJtc2_AlePJB4ogEN16G68gwJfHeEGlBHtO1A6Ol734xfRhG8g-UdmvxGYEX3FQJOCylHqjXFp8B2pMFH98J8UV1f0Gb5vhA",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAzLTI5agcIARIDQU1TGhUSCjIwMjctMDQtMDdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBnNTJ6"
+     "lat": 46.2043907,
+     "lon": 6.1431577,
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8KnZ49jzEb6Wgy6tvT1bGqHqL2jyHsAG9eQbGIiO2zIASEmyFNMDvUn7o0EuTD2EeSzufhbrv00y_CXmvW_71l-fxQyoz2yvCpLmJlA",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTA0agcIARIDQU1TGhUSCjIwMjYtMTItMTNyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAzOTAy"
     },
     {
      "name": "Barcelona",
      "country": "Spain",
      "code": "BCN",
      "id": "/m/01f62",
-     "price": 124,
-     "start_date": "2026-12-13",
-     "end_date": "2026-12-20",
+     "price": 115,
+     "start_date": "2026-12-11",
+     "end_date": "2026-12-18",
      "stops": 0,
      "duration": 140,
      "airline": "Transavia and Vueling",
@@ -346,41 +262,41 @@
      "lat": 41.3874374,
      "lon": 2.1686496,
      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR2Zry5fT8CDZ7BzRos141fuxjtJEVf2oicTxcSGYPDETRNheDbbishAau7MbwyXyFJkgxtES2fk7TbwQ8aVuTGSxWLprnqK9yCfu0_g",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTEzagcIARIDQU1TGhUSCjIwMjYtMTItMjByBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxZjYy"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTExagcIARIDQU1TGhUSCjIwMjYtMTItMThyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxZjYy"
+    },
+    {
+     "name": "Naples",
+     "country": "Italy",
+     "code": "NAP",
+     "id": "/g/1233f22n",
+     "price": 117,
+     "start_date": "2027-03-04",
+     "end_date": "2027-03-13",
+     "stops": 0,
+     "duration": 145,
+     "airline": "easyJet",
+     "airline_code": "U2",
+     "lat": 40.8517746,
+     "lon": 14.2681244,
+     "image": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTqG5ywCaWZL7Yjf7LU_zRbxz0q2MYKtFSKzgfCxBghmbbSJthI-RWe3idQ3odcCWJXa9sENUMFTb-shqMTpdma20Jt2qFbLaPx28WG2g",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAzLTA0agcIARIDQU1TGhUSCjIwMjctMDMtMTNyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBESoPCAMSCy9nLzEyMzNmMjJu"
     },
     {
      "name": "Lisbon",
      "country": "Portugal",
      "code": "LIS",
      "id": "/m/04llb",
-     "price": 129,
-     "start_date": "2026-12-05",
-     "end_date": "2026-12-14",
+     "price": 125,
+     "start_date": "2027-02-26",
+     "end_date": "2027-03-04",
      "stops": 0,
-     "duration": 180,
+     "duration": 175,
      "airline": "Transavia",
      "airline_code": "HV",
      "lat": 38.7222524,
      "lon": -9.1393366,
      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi-3njUkXEYdomku6zLNILg9DH5_v50zXJVvsDvf22pr60vFZIn0TCKhcPTkmQwQdLQSgml-e83PrkO4Rc-iTqJyxAbTLD2WkDu8zg4w",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTA1agcIARIDQU1TGhUSCjIwMjYtMTItMTRyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0bGxi"
-    },
-    {
-     "name": "Sintra",
-     "country": "Portugal",
-     "code": "LIS",
-     "id": "/m/019858",
-     "price": 129,
-     "start_date": "2026-12-05",
-     "end_date": "2026-12-14",
-     "stops": 0,
-     "duration": 180,
-     "airline": "Transavia",
-     "airline_code": "HV",
-     "lat": 38.8233416,
-     "lon": -9.3229213,
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSi5ErAQwoTB43QjeJYziDYmhbRWmlkTbclnZFuoJnzItTBI6Rg7vMLBs2RKIxdDnnIZMUjLWW7aWFdtM1xkDPPKdnmi5JMrfaLvtMGqQ",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTA1agcIARIDQU1TGhUSCjIwMjYtMTItMTRyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxOTg1OA"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI2agcIARIDQU1TGhUSCjIwMjctMDMtMDRyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0bGxi"
     },
     {
      "name": "Porto",
@@ -389,7 +305,7 @@
      "id": "/m/0pmn7",
      "price": 130,
      "start_date": "2026-11-29",
-     "end_date": "2026-12-08",
+     "end_date": "2026-12-05",
      "stops": 0,
      "duration": 165,
      "airline": "Transavia",
@@ -397,84 +313,33 @@
      "lat": 41.1579438,
      "lon": -8.6291053,
      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVJGYgm2p3tZ7Wqsm8Jrw6hnHiwvT9Ymhm4G0RcePvYqwWrjWCxW1CFko2Hv-oqa1-Mv-9UOFVRS3_FVx176rDUHgKRo_m3LYsmbyPIQ",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTI5agcIARIDQU1TGhUSCjIwMjYtMTItMDhyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBwbW43"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTI5agcIARIDQU1TGhUSCjIwMjYtMTItMDVyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBwbW43"
     },
     {
-     "name": "Braga",
+     "name": "Faro",
      "country": "Portugal",
-     "code": "OPO",
-     "id": "/m/026xgs",
+     "code": "FAO",
+     "id": "/m/029v4j",
      "price": 130,
-     "start_date": "2026-11-29",
-     "end_date": "2026-12-08",
+     "start_date": "2027-01-17",
+     "end_date": "2027-01-24",
      "stops": 0,
-     "duration": 165,
+     "duration": 185,
      "airline": "Transavia",
      "airline_code": "HV",
-     "lat": 41.5454486,
-     "lon": -8.426507,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Kh-9vuM1Xcz1YBAnbgwv24A7NeQL_oUAlJ-9kVwOpOeNo5q2MZ2eSPPBdedhrGnkVMP6DM5N8fz09JZzTJYH5JHaIVnMDXEHw3zFuA",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTI5agcIARIDQU1TGhUSCjIwMjYtMTItMDhyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyNnhncw"
-    },
-    {
-     "name": "Sardinia",
-     "country": "Italy",
-     "code": "OLB",
-     "id": "/m/078lk",
-     "price": 139,
-     "start_date": "2027-04-19",
-     "end_date": "2027-04-27",
-     "stops": 0,
-     "duration": 145,
-     "airline": "Transavia and easyJet",
-     "airline_code": "multi",
-     "lat": 40.1208752,
-     "lon": 9.0128926,
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj3d7f6403uWReLh6BIduOtY1XoYuCjo5RItozQK4uViEO4cX5wHDz_bfFKcQy--un51SubFYfZXAkPhu6wUsWpGSBH7h3sbWeKeYx-A",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTE5agcIARIDQU1TGhUSCjIwMjctMDQtMjdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3OGxr"
-    },
-    {
-     "name": "Athens",
-     "country": "Greece",
-     "code": "ATH",
-     "id": "/m/0n2z",
-     "price": 140,
-     "start_date": "2026-12-04",
-     "end_date": "2026-12-11",
-     "stops": 0,
-     "duration": 200,
-     "airline": "Transavia",
-     "airline_code": "HV",
-     "lat": 37.9838096,
-     "lon": 23.7275388,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQogyXj6m-TGp0s3FAMCqU7-77RCsQQ4FuuMVBLHVkalZqIn-qbF2WCSKc0yLLyqN4KkK2RpLUBGJnr6amiZ4_CzyIEOCyqghnkB8GdtQ",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTA0agcIARIDQU1TGhUSCjIwMjYtMTItMTFyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzBuMno"
-    },
-    {
-     "name": "Madrid",
-     "country": "Spain",
-     "code": "MAD",
-     "id": "/m/056_y",
-     "price": 140,
-     "start_date": "2027-01-10",
-     "end_date": "2027-01-19",
-     "stops": 0,
-     "duration": 160,
-     "airline": "Air Europa",
-     "airline_code": "UX",
-     "lat": 40.4167279,
-     "lon": -3.7032905,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiaNqWAE3IUqPuNUQrVgXskJXc71yyaquPJak6TnwikJRj-aoeySqD_fdKJ0S2GvCaY2imsxQV5I7Dav9boXFtPB8447h7NhsU-gJGng",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTEwagcIARIDQU1TGhUSCjIwMjctMDEtMTlyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1Nl95"
+     "lat": 37.0164626,
+     "lon": -7.9351983,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjW-6WDhvlQyE5e1Vdx_9FVar-qu7qgMURqBBDBw7Sx9ef_MgUmf0cMjbFGM9ML_KIYzZBFkan4cDkRCYdbYlRzU6h6lzKgrH1NjXLYQ",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTE3agcIARIDQU1TGhUSCjIwMjctMDEtMjRyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyOXY0ag"
     },
     {
      "name": "Salzburg",
      "country": "Austria",
      "code": "SZG",
      "id": "/m/0b1mf",
-     "price": 140,
-     "start_date": "2026-12-05",
-     "end_date": "2026-12-12",
+     "price": 138,
+     "start_date": "2027-04-03",
+     "end_date": "2027-04-11",
      "stops": 0,
      "duration": 95,
      "airline": "Transavia",
@@ -482,7 +347,41 @@
      "lat": 47.8014154,
      "lon": 13.0448441,
      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB7jTFciRN_LmU3dnlBI9PmHKjcxvoryiGZCvBw62WrsKgRGqwCFVPOgwOs39l_K6hQyMZscO6aMPyO-SNsF8wF5y8oeKLiDQs3AUMjA",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTA1agcIARIDQU1TGhUSCjIwMjYtMTItMTJyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBiMW1m"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTAzagcIARIDQU1TGhUSCjIwMjctMDQtMTFyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBiMW1m"
+    },
+    {
+     "name": "Madrid",
+     "country": "Spain",
+     "code": "MAD",
+     "id": "/m/056_y",
+     "price": 140,
+     "start_date": "2027-01-11",
+     "end_date": "2027-01-19",
+     "stops": 0,
+     "duration": 165,
+     "airline": "Iberia",
+     "airline_code": "IB",
+     "lat": 40.4167279,
+     "lon": -3.7032905,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiaNqWAE3IUqPuNUQrVgXskJXc71yyaquPJak6TnwikJRj-aoeySqD_fdKJ0S2GvCaY2imsxQV5I7Dav9boXFtPB8447h7NhsU-gJGng",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTExagcIARIDQU1TGhUSCjIwMjctMDEtMTlyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1Nl95"
+    },
+    {
+     "name": "Athens",
+     "country": "Greece",
+     "code": "ATH",
+     "id": "/m/0n2z",
+     "price": 140,
+     "start_date": "2027-01-17",
+     "end_date": "2027-01-23",
+     "stops": 0,
+     "duration": 200,
+     "airline": "Transavia",
+     "airline_code": "HV",
+     "lat": 37.9838096,
+     "lon": 23.7275388,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQogyXj6m-TGp0s3FAMCqU7-77RCsQQ4FuuMVBLHVkalZqIn-qbF2WCSKc0yLLyqN4KkK2RpLUBGJnr6amiZ4_CzyIEOCyqghnkB8GdtQ",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTE3agcIARIDQU1TGhUSCjIwMjctMDEtMjNyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzBuMno"
     },
     {
      "name": "Istanbul",
@@ -490,8 +389,8 @@
      "code": "SAW",
      "id": "/m/09949m",
      "price": 148,
-     "start_date": "2026-12-03",
-     "end_date": "2026-12-09",
+     "start_date": "2026-12-04",
+     "end_date": "2026-12-12",
      "stops": 0,
      "duration": 210,
      "airline": "Pegasus",
@@ -499,24 +398,7 @@
      "lat": 41.0082376,
      "lon": 28.9783589,
      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCxBjNwAoLrTOKowDJwZyOgqpPqpGuPY1umCd0ey6x2mma7s1rFxR63gC-wiSQxRp8LzzpwbK_vjhTOg",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTAzagcIARIDQU1TGhUSCjIwMjYtMTItMDlyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5OTQ5bQ"
-    },
-    {
-     "name": "Split",
-     "country": "Croatia",
-     "code": "SPU",
-     "id": "/m/01g_k3",
-     "price": 152,
-     "start_date": "2027-03-28",
-     "end_date": "2027-04-03",
-     "stops": 0,
-     "duration": 130,
-     "airline": "KLM and easyJet",
-     "airline_code": "multi",
-     "lat": 43.5147118,
-     "lon": 16.4435148,
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRm_7HtSiZ4LfqO6Zrj90tLRnl8Cg7k7Uy2bHhUQFZ49n903YsvibliOs9cvotP03sZkU1V8hbsnx8LSfAWvrkciqO3ExDdo-LMjarmKw",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAzLTI4agcIARIDQU1TGhUSCjIwMjctMDQtMDNyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxZ19rMw"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTA0agcIARIDQU1TGhUSCjIwMjYtMTItMTJyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5OTQ5bQ"
     },
     {
      "name": "Berlin",
@@ -524,50 +406,50 @@
      "code": "BER",
      "id": "/m/0156q",
      "price": 160,
-     "start_date": "2026-11-14",
-     "end_date": "2026-11-21",
+     "start_date": "2027-04-24",
+     "end_date": "2027-05-01",
      "stops": 0,
-     "duration": 80,
+     "duration": 75,
      "airline": "KLM",
      "airline_code": "KL",
      "lat": 52.5200066,
      "lon": 13.404954,
      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrFo-Rf52zx3hxicgyBFixzlpQTXfApzCDlg31BL6JXke1gp2U8rX2xF7cg6Hx98moJXttM16FATcpcFr3YILO0xaAzgM3YzeuecfK4A",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTE0agcIARIDQU1TGhUSCjIwMjYtMTEtMjFyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxNTZx"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTI0agcIARIDQU1TGhUSCjIwMjctMDUtMDFyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxNTZx"
     },
     {
      "name": "Paris",
      "country": "France",
      "code": "CDG",
      "id": "/m/05qtj",
-     "price": 175,
-     "start_date": "2026-11-07",
-     "end_date": "2026-11-13",
+     "price": 176,
+     "start_date": "2027-04-16",
+     "end_date": "2027-04-24",
      "stops": 0,
-     "duration": 80,
-     "airline": "Air France",
-     "airline_code": "AF",
+     "duration": 75,
+     "airline": "Air France and KLM",
+     "airline_code": "multi",
      "lat": 48.8575475,
      "lon": 2.3513765,
      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqBkfxJKf4FPkN9wibVFEjWDzIwnWCbOSCc1PtKLTbh7iXUGcunx5lB_WSR6jCDup9b1zSVKaalqcHcytus1mpsDDWoFnnaYuLS7UR5A",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTA3agcIARIDQU1TGhUSCjIwMjYtMTEtMTNyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1cXRq"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTE2agcIARIDQU1TGhUSCjIwMjctMDQtMjRyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1cXRq"
     },
     {
      "name": "Budapest",
      "country": "Hungary",
      "code": "BUD",
      "id": "/m/095w_",
-     "price": 176,
-     "start_date": "2026-11-28",
-     "end_date": "2026-12-05",
+     "price": 177,
+     "start_date": "2027-04-01",
+     "end_date": "2027-04-08",
      "stops": 0,
-     "duration": 120,
+     "duration": 115,
      "airline": "KLM",
      "airline_code": "KL",
      "lat": 47.497912,
      "lon": 19.040235,
      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0rV5HoLeOZjEbBvMmLiJHPXGQa80uh1ibFXtJRBjq-iD4A7YJwwlJzomhDntpHZm2IJXyhmDbsC77l74ABeUgbu2GuirxKkP1Pnq8XA",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTI4agcIARIDQU1TGhUSCjIwMjYtMTItMDVyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5NXdf"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTAxagcIARIDQU1TGhUSCjIwMjctMDQtMDhyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5NXdf"
     },
     {
      "name": "Rome",
@@ -575,127 +457,25 @@
      "code": "FCO",
      "id": "/m/06c62",
      "price": 179,
-     "start_date": "2026-11-15",
+     "start_date": "2026-11-16",
      "end_date": "2026-11-24",
      "stops": 0,
-     "duration": 140,
+     "duration": 130,
      "airline": "KLM",
      "airline_code": "KL",
      "lat": 41.8967068,
      "lon": 12.4822025,
      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbPDHRJ1mpe3Ciqhm0quXXrKsDcz2TFBAJZrdC9aINdpgSwAxbdlGVr0n7KCOhIkfKc3kK3BTeeb-muzbqKNxrwqugqC0U0Rh7IhLxyg",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTE1agcIARIDQU1TGhUSCjIwMjYtMTEtMjRyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2YzYy"
-    },
-    {
-     "name": "Hamburg",
-     "country": "Germany",
-     "code": "HAM",
-     "id": "/m/03hrz",
-     "price": 192,
-     "start_date": "2026-11-20",
-     "end_date": "2026-11-26",
-     "stops": 0,
-     "duration": 60,
-     "airline": "KLM",
-     "airline_code": "KL",
-     "lat": 53.5488282,
-     "lon": 9.9871703,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_xzXPEdEKSnZpgLW8sZWEKQ7kH_ztE4dmaKENLdd6l1GP_VNq5DscYlRirKP0NNKAP211ztAXSJeFB-8boyit8Fe-bs6MkQvHEHdllA",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTIwagcIARIDQU1TGhUSCjIwMjYtMTEtMjZyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAzaHJ6"
-    },
-    {
-     "name": "Florence",
-     "country": "Italy",
-     "code": "FLR",
-     "id": "/m/031y2",
-     "price": 196,
-     "start_date": "2026-11-12",
-     "end_date": "2026-11-21",
-     "stops": 0,
-     "duration": 115,
-     "airline": "KLM",
-     "airline_code": "KL",
-     "lat": 43.7699685,
-     "lon": 11.2576706,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYl3u2KPEF9mn-698OBtX19WEDpT0ed1EhT12hey5VRkWMCYIvtZ_mlGmE_6Q_1CgyuxGRRGnfn9SHlntudL017v5tKQmt6AJr4pQvdA",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTEyagcIARIDQU1TGhUSCjIwMjYtMTEtMjFyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAzMXky"
-    },
-    {
-     "name": "Brașov",
-     "country": "Romania",
-     "code": "OTP",
-     "id": "/m/0hjtg",
-     "price": 197,
-     "start_date": "2027-03-22",
-     "end_date": "2027-03-31",
-     "stops": 1,
-     "duration": 260,
-     "airline": "Air Serbia",
-     "airline_code": "JU",
-     "lat": 45.6426802,
-     "lon": 25.5887252,
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhWg2hxitoYtur-TwNKfAkA4__aboloTkbvQesoxo9oc76EhXfsWNmEqo3AgS_FPjxC-6c0EqjhvBVK775zNVCiFrePr4Ug7_r-jJuAw",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAzLTIyagcIARIDQU1TGhUSCjIwMjctMDMtMzFyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoanRn"
-    },
-    {
-     "name": "Antalya",
-     "country": "Türkiye",
-     "code": "AYT",
-     "id": "/m/01_hhp",
-     "price": 198,
-     "start_date": "2026-11-30",
-     "end_date": "2026-12-06",
-     "stops": 1,
-     "duration": 250,
-     "airline": "Corendon and AJet",
-     "airline_code": "multi",
-     "lat": 36.8968908,
-     "lon": 30.7133233,
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnI3Japv2PHXdSYu-aAyQBgPZI8vyodwhqjEYQfDyFgJ1fcW9lUPbUQwZftahWvgLuTbhH_3th__01xgpJsx4xTZK3iuK-AMCx-eye5A",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTMwagcIARIDQU1TGhUSCjIwMjYtMTItMDZyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxX2hocA"
-    },
-    {
-     "name": "Kraków",
-     "country": "Poland",
-     "code": "KRK",
-     "id": "/m/0491y",
-     "price": 199,
-     "start_date": "2026-12-14",
-     "end_date": "2026-12-21",
-     "stops": 0,
-     "duration": 120,
-     "airline": "KLM",
-     "airline_code": "KL",
-     "lat": 50.0646501,
-     "lon": 19.9449799,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFJmpHfqhMHzYj8BESFpR9Z8gwMptit1U8EuYzbNOXDoQO486gP3A4D8hRWPGjIEAlMbzJLYH__RCEoXiW4EClduwwGVIsuzwMddWkcA",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTE0agcIARIDQU1TGhUSCjIwMjYtMTItMjFyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0OTF5"
-    },
-    {
-     "name": "Vienna",
-     "country": "Austria",
-     "code": "VIE",
-     "id": "/m/0fhp9",
-     "price": 200,
-     "start_date": "2026-11-13",
-     "end_date": "2026-11-19",
-     "stops": 0,
-     "duration": 100,
-     "airline": "KLM",
-     "airline_code": "KL",
-     "lat": 48.2080696,
-     "lon": 16.3713095,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMIYU8vv1VZzdDH4cPvyyiDbdjbZVjfqDSFUnzO9a32l4g4VUvRBsr1nFGZqxXgxiZgkBv6po68PMHh6NSIqNCqM8L4ZH7nHZEIQqxiA",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTEzagcIARIDQU1TGhUSCjIwMjYtMTEtMTlyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmaHA5"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTE2agcIARIDQU1TGhUSCjIwMjYtMTEtMjRyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2YzYy"
     },
     {
      "name": "Munich",
      "country": "Germany",
      "code": "MUC",
      "id": "/m/02h6_6p",
-     "price": 201,
-     "start_date": "2026-11-05",
-     "end_date": "2026-11-11",
+     "price": 180,
+     "start_date": "2026-12-04",
+     "end_date": "2026-12-10",
      "stops": 0,
      "duration": 85,
      "airline": "KLM",
@@ -703,16 +483,33 @@
      "lat": 48.1351253,
      "lon": 11.5819806,
      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_6gtApFe2tOHhproeOzj1XVyhkFzg96JJsnC-RjAX7pMyNitfWlL6RELvi3k25802wTvN3Lioy44KcolaJemEEOcnstK-UpGifLdi_w",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTA1agcIARIDQU1TGhUSCjIwMjYtMTEtMTFyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBECoOCAMSCi9tLzAyaDZfNnA"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTA0agcIARIDQU1TGhUSCjIwMjYtMTItMTByBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBECoOCAMSCi9tLzAyaDZfNnA"
+    },
+    {
+     "name": "Granada",
+     "country": "Spain",
+     "code": "GRX",
+     "id": "/m/09jq0",
+     "price": 188,
+     "start_date": "2027-04-04",
+     "end_date": "2027-04-13",
+     "stops": 1,
+     "duration": 175,
+     "airline": "Transavia and Vueling",
+     "airline_code": "multi",
+     "lat": 37.1824607,
+     "lon": -3.6011676,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYEO_F7A9Cppu2iF314xuyHZ3KGLtjMzYnX1pfKb9oaaYugedtI4nvgzrACcZD8DYGHFFQc8FEjYO3SiHFOd5Io6SuBatK0Dju0HjlTg",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTA0agcIARIDQU1TGhUSCjIwMjctMDQtMTNyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5anEw"
     },
     {
      "name": "Chișinău",
      "country": "Moldova",
      "code": "RMO",
      "id": "/m/0fn77",
-     "price": 201,
-     "start_date": "2026-11-28",
-     "end_date": "2026-12-04",
+     "price": 188,
+     "start_date": "2027-02-27",
+     "end_date": "2027-03-05",
      "stops": 1,
      "duration": 170,
      "airline": "FLYONE and TAROM",
@@ -720,16 +517,118 @@
      "lat": 47.0104529,
      "lon": 28.8638103,
      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAyk7sNMBOXk0ijboxeNfN1mm-Crr6EYu_MiuHm5SKvT2cBidk5-7gAqAoTsEh0VznqmLtqqUIdfiRg_jiCUXcMF5-o-F9Gd7YEE86bQ",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTI4agcIARIDQU1TGhUSCjIwMjYtMTItMDRyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbjc3"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI3agcIARIDQU1TGhUSCjIwMjctMDMtMDVyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbjc3"
+    },
+    {
+     "name": "Warsaw",
+     "country": "Poland",
+     "code": "WAW",
+     "id": "/m/081m_",
+     "price": 190,
+     "start_date": "2027-04-23",
+     "end_date": "2027-04-30",
+     "stops": 0,
+     "duration": 115,
+     "airline": "KLM",
+     "airline_code": "KL",
+     "lat": 52.2296756,
+     "lon": 21.0122287,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMByFzTq7tTX3ScNBTx6O4X_PEDPacDz2SAZs4pGyfVxPLCGgjurQQoxYNIooC3iyp5jGzWHRQ-gTKuWtrJo56eNzXqTtu1T3T93zDhQ",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTIzagcIARIDQU1TGhUSCjIwMjctMDQtMzByBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA4MW1f"
+    },
+    {
+     "name": "Hamburg",
+     "country": "Germany",
+     "code": "HAM",
+     "id": "/m/03hrz",
+     "price": 192,
+     "start_date": "2026-12-25",
+     "end_date": "2027-01-01",
+     "stops": 0,
+     "duration": 60,
+     "airline": "KLM",
+     "airline_code": "KL",
+     "lat": 53.5488282,
+     "lon": 9.9871703,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_xzXPEdEKSnZpgLW8sZWEKQ7kH_ztE4dmaKENLdd6l1GP_VNq5DscYlRirKP0NNKAP211ztAXSJeFB-8boyit8Fe-bs6MkQvHEHdllA",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTI1agcIARIDQU1TGhUSCjIwMjctMDEtMDFyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAzaHJ6"
+    },
+    {
+     "name": "Florence",
+     "country": "Italy",
+     "code": "FLR",
+     "id": "/m/031y2",
+     "price": 194,
+     "start_date": "2026-12-03",
+     "end_date": "2026-12-10",
+     "stops": 0,
+     "duration": 115,
+     "airline": "KLM",
+     "airline_code": "KL",
+     "lat": 43.7699685,
+     "lon": 11.2576706,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYl3u2KPEF9mn-698OBtX19WEDpT0ed1EhT12hey5VRkWMCYIvtZ_mlGmE_6Q_1CgyuxGRRGnfn9SHlntudL017v5tKQmt6AJr4pQvdA",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTAzagcIARIDQU1TGhUSCjIwMjYtMTItMTByBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAzMXky"
+    },
+    {
+     "name": "Antalya",
+     "country": "Türkiye",
+     "code": "AYT",
+     "id": "/m/01_hhp",
+     "price": 196,
+     "start_date": "2027-04-19",
+     "end_date": "2027-04-27",
+     "stops": 0,
+     "duration": 225,
+     "airline": "Transavia and Pegasus",
+     "airline_code": "multi",
+     "lat": 36.8968908,
+     "lon": 30.7133233,
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnI3Japv2PHXdSYu-aAyQBgPZI8vyodwhqjEYQfDyFgJ1fcW9lUPbUQwZftahWvgLuTbhH_3th__01xgpJsx4xTZK3iuK-AMCx-eye5A",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTE5agcIARIDQU1TGhUSCjIwMjctMDQtMjdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxX2hocA"
+    },
+    {
+     "name": "Vienna",
+     "country": "Austria",
+     "code": "VIE",
+     "id": "/m/0fhp9",
+     "price": 200,
+     "start_date": "2027-04-03",
+     "end_date": "2027-04-10",
+     "stops": 0,
+     "duration": 105,
+     "airline": "KLM",
+     "airline_code": "KL",
+     "lat": 48.2080696,
+     "lon": 16.3713095,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMIYU8vv1VZzdDH4cPvyyiDbdjbZVjfqDSFUnzO9a32l4g4VUvRBsr1nFGZqxXgxiZgkBv6po68PMHh6NSIqNCqM8L4ZH7nHZEIQqxiA",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTAzagcIARIDQU1TGhUSCjIwMjctMDQtMTByBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmaHA5"
+    },
+    {
+     "name": "Kraków",
+     "country": "Poland",
+     "code": "KRK",
+     "id": "/m/0491y",
+     "price": 200,
+     "start_date": "2027-04-03",
+     "end_date": "2027-04-10",
+     "stops": 0,
+     "duration": 115,
+     "airline": "KLM",
+     "airline_code": "KL",
+     "lat": 50.0646501,
+     "lon": 19.9449799,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFJmpHfqhMHzYj8BESFpR9Z8gwMptit1U8EuYzbNOXDoQO486gP3A4D8hRWPGjIEAlMbzJLYH__RCEoXiW4EClduwwGVIsuzwMddWkcA",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTAzagcIARIDQU1TGhUSCjIwMjctMDQtMTByBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0OTF5"
     },
     {
      "name": "Dubrovnik",
      "country": "Croatia",
      "code": "DBV",
      "id": "/m/0fbwq",
-     "price": 203,
-     "start_date": "2027-01-04",
-     "end_date": "2027-01-10",
+     "price": 202,
+     "start_date": "2027-04-30",
+     "end_date": "2027-05-09",
      "stops": 1,
      "duration": 270,
      "airline": "Air Serbia",
@@ -737,16 +636,33 @@
      "lat": 42.6506606,
      "lon": 18.0944238,
      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPngpnZYa7mJeXbr5mVem90Fvs9bvJ0IbBLT3MytW8sNGMO-KLYudnEvINd3drJvgyUaNkqgm8uynyshQy_g4pONh9fLZewJ8JgtVaDw",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTA0agcIARIDQU1TGhUSCjIwMjctMDEtMTByBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmYndx"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTMwagcIARIDQU1TGhUSCjIwMjctMDUtMDlyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmYndx"
+    },
+    {
+     "name": "Ljubljana",
+     "country": "Slovenia",
+     "code": "LJU",
+     "id": "/m/0bmm4",
+     "price": 202,
+     "start_date": "2027-02-04",
+     "end_date": "2027-02-10",
+     "stops": 1,
+     "duration": 595,
+     "airline": "Air Serbia",
+     "airline_code": "JU",
+     "lat": 46.0569465,
+     "lon": 14.5057515,
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_s7kdb17sLah-pDXGRe5puI8pZNCUmXZESvET2o0EJeHiI6abJiR7y1CZO8iqv3-bvlmK8HmqfPJ6ESWLNFmTgIzMoNjUcRGHLj_iCg",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTA0agcIARIDQU1TGhUSCjIwMjctMDItMTByBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBibW00"
     },
     {
      "name": "Zürich",
      "country": "Switzerland",
      "code": "ZRH",
      "id": "/m/08966",
-     "price": 205,
-     "start_date": "2027-01-07",
-     "end_date": "2027-01-14",
+     "price": 208,
+     "start_date": "2027-04-01",
+     "end_date": "2027-04-10",
      "stops": 0,
      "duration": 85,
      "airline": "SWISS",
@@ -754,33 +670,67 @@
      "lat": 47.3768866,
      "lon": 8.541694,
      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQa8T7B_x1IiqSq46kDfePp_hqEcKKQPV6jVElPOOfhnSQRCSEBpLQJJUyIpMO_t3_fGaNeGKay7u8jLfB02lYM_KQ7rWmhHlsHPRNJiQ",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDQU1TGhUSCjIwMjctMDEtMTRyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA4OTY2"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTAxagcIARIDQU1TGhUSCjIwMjctMDQtMTByBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA4OTY2"
     },
     {
      "name": "Cork",
      "country": "Ireland",
      "code": "ORK",
      "id": "/m/0clz7",
-     "price": 208,
-     "start_date": "2026-12-04",
-     "end_date": "2026-12-12",
+     "price": 209,
+     "start_date": "2027-04-10",
+     "end_date": "2027-04-18",
      "stops": 0,
-     "duration": 105,
+     "duration": 110,
      "airline": "KLM",
      "airline_code": "KL",
      "lat": 51.8985143,
      "lon": -8.4756035,
      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGtgfQ8FBAwpNpMyFaLuyiQBNuNq6PyAsr5mwuZWbpu8jaQLkrEOmT4MnpC8wq-WqDKIFFX9Tg1LRak2YU_PkVaSvmLcyGzPpnLsZoSg",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTA0agcIARIDQU1TGhUSCjIwMjYtMTItMTJyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjbHo3"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTEwagcIARIDQU1TGhUSCjIwMjctMDQtMThyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjbHo3"
+    },
+    {
+     "name": "Frankfurt am Main",
+     "country": "Germany",
+     "code": "FRA",
+     "id": "/m/02z0j",
+     "price": 217,
+     "start_date": "2027-04-01",
+     "end_date": "2027-04-07",
+     "stops": 0,
+     "duration": 65,
+     "airline": "KLM",
+     "airline_code": "KL",
+     "lat": 50.1109221,
+     "lon": 8.6821267,
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoO1N9Kqv7W1PWgpxrU4IB2bm8WCEKXFT_OuoN0hcJQ9jXfynIAlKNYxF2Q36Oq95eUML9gfe0G76t1N50Dn4lsSpyjwzkBWD9VxwU6g",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTAxagcIARIDQU1TGhUSCjIwMjctMDQtMDdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAyejBq"
+    },
+    {
+     "name": "Kayseri",
+     "country": "Türkiye",
+     "code": "ASR",
+     "id": "/m/01k571",
+     "price": 218,
+     "start_date": "2026-12-03",
+     "end_date": "2026-12-09",
+     "stops": 1,
+     "duration": 400,
+     "airline": "Pegasus",
+     "airline_code": "PC",
+     "lat": 38.720489,
+     "lon": 35.482597,
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKHnfn4Ch3vscIFED79cSroaB9BtGhwAbF8MKNtk-2oGOCDPUJtwlWL7rWXKrspzWHx2egKAj8vUrdu5FrG1TKoxaBraRQX0OCrkaN1w",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTAzagcIARIDQU1TGhUSCjIwMjYtMTItMDlyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxazU3MQ"
     },
     {
      "name": "Bordeaux",
      "country": "France",
      "code": "BOD",
      "id": "/m/01b85",
-     "price": 225,
-     "start_date": "2026-11-23",
-     "end_date": "2026-12-02",
+     "price": 226,
+     "start_date": "2027-04-04",
+     "end_date": "2027-04-13",
      "stops": 0,
      "duration": 100,
      "airline": "KLM",
@@ -788,75 +738,92 @@
      "lat": 44.8416106,
      "lon": -0.5810938,
      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-E0Wp1CSrOIzSfL7Ed1irGj6CvzcpP4t6wvbpV0I3A32COycBlJ5pDtcBBnut52bmYsaWlmzvZy3PVV-aez8cXYoApI16QmuPrG1-9w",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTIzagcIARIDQU1TGhUSCjIwMjYtMTItMDJyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxYjg1"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTA0agcIARIDQU1TGhUSCjIwMjctMDQtMTNyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxYjg1"
     },
     {
-     "name": "Cappadocia",
-     "country": "Türkiye",
-     "code": "ASR",
-     "id": "/m/0kpgn",
-     "price": 236,
-     "start_date": "2026-11-16",
-     "end_date": "2026-11-23",
-     "stops": 1,
-     "duration": 780,
-     "airline": "Pegasus",
-     "airline_code": "PC",
-     "lat": 38.6586639,
-     "lon": 34.8531604,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmmaUh3yo-MqMaWjl6e5-Rg0xMP_iMBD4p1E1W8FISftGR0oHVZ-ivMBDmCKJKgrq5qttLxrD92jZoCFJBGjNFuDEDQiFHj3Hw4d2IXQ",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTE2agcIARIDQU1TGhUSCjIwMjYtMTEtMjNyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBrcGdu"
-    },
-    {
-     "name": "Luxembourg",
-     "country": "Luxembourg",
-     "code": "LUX",
-     "id": "/m/04g61",
-     "price": 246,
-     "start_date": "2026-12-27",
-     "end_date": "2027-01-03",
+     "name": "Marseille",
+     "country": "France",
+     "code": "MRS",
+     "id": "/m/0jdtt",
+     "price": 228,
+     "start_date": "2027-04-15",
+     "end_date": "2027-04-21",
      "stops": 0,
-     "duration": 55,
+     "duration": 110,
      "airline": "KLM",
      "airline_code": "KL",
-     "lat": 49.815273,
-     "lon": 6.129583,
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCNYwqA3DCo8osIWMA_GZCpeth7hU0ilYBDEcR_yAJfv0i1wY4Ntw72Blxns3cs5_AvDAZFcyMaE2M8824iRajMcxE-34WYdTfnc77Zg",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTI3agcIARIDQU1TGhUSCjIwMjctMDEtMDNyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0ZzYx"
+     "lat": 43.3025742,
+     "lon": 5.3690743,
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQ9xCM45seAVeW_iXjskrz455DM6Sq50NBtHMleQf97iKfxNpjfTIiqpZcgJsIBUEJzdnhZzQW8GKHDk3PCGsGwSmsg8uIHS_gcRwQFg",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTE1agcIARIDQU1TGhUSCjIwMjctMDQtMjFyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBqZHR0"
     },
     {
      "name": "Santorini",
      "country": "Greece",
      "code": "JTR",
      "id": "/m/070t9",
-     "price": 299,
-     "start_date": "2027-02-08",
-     "end_date": "2027-02-16",
+     "price": 262,
+     "start_date": "2027-04-19",
+     "end_date": "2027-04-26",
      "stops": 1,
-     "duration": 360,
-     "airline": "Aegean and SKY express",
+     "duration": 365,
+     "airline": "SKY express and Transavia",
      "airline_code": "multi",
      "lat": 36.3931562,
      "lon": 25.4615092,
      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6OQ143mXHrW6p0pePDsw5ZDLeuMzIppuzJOmbEhH2eXzzQZnyRdnBMYcnLY8jhWjUO4uNK22HVnMSiN7lQ2Enbg_R8lkH5Hnl_vqajQ",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTA4agcIARIDQU1TGhUSCjIwMjctMDItMTZyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3MHQ5"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTE5agcIARIDQU1TGhUSCjIwMjctMDQtMjZyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3MHQ5"
     },
     {
      "name": "Mykonos",
      "country": "Greece",
      "code": "JMK",
      "id": "/m/02gtbh",
-     "price": 313,
-     "start_date": "2027-01-21",
-     "end_date": "2027-01-27",
+     "price": 280,
+     "start_date": "2027-04-08",
+     "end_date": "2027-04-17",
      "stops": 1,
-     "duration": 1010,
+     "duration": 390,
      "airline": "SKY express",
      "airline_code": "GQ",
      "lat": 37.4414601,
      "lon": 25.3667218,
      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQfJTKBNS1BnMT8zOTrD6UhswoPSIWsRZXqofG-kG2VwWHE8DrXrHsLY825-wpoqkwsRkXfirFF9zISQG7Uh46E758rSkkz_00b_2uhw",
-     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTIxagcIARIDQU1TGhUSCjIwMjctMDEtMjdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyZ3RiaA"
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTA4agcIARIDQU1TGhUSCjIwMjctMDQtMTdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyZ3RiaA"
+    },
+    {
+     "name": "Strasbourg",
+     "country": "France",
+     "code": "XWG",
+     "id": "/m/09b83",
+     "price": 300,
+     "start_date": "2026-11-26",
+     "end_date": "2026-12-02",
+     "stops": 3,
+     "duration": 497,
+     "airline": "AccesRail and Air France",
+     "airline_code": "multi",
+     "lat": 48.5734053,
+     "lon": 7.7521113,
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMUivxIQbefOB2lIoq9eoJp6Kx6GcUWtK5w1765lM4Wi2-Mjjgwkaaj0UjawZYvgxT3mfXMc_Ig40-2VnUXrMkxWq03M7ELkaamq_knQ",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTExLTI2agcIARIDQU1TGhUSCjIwMjYtMTItMDJyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5Yjgz"
+    },
+    {
+     "name": "Minsk",
+     "country": "Belarus",
+     "code": "MSQ",
+     "id": "/m/0dlxj",
+     "price": 961,
+     "start_date": "2026-12-31",
+     "end_date": "2027-01-07",
+     "stops": 1,
+     "duration": 1460,
+     "airline": "Turkish Airlines",
+     "airline_code": "TK",
+     "lat": 53.9006011,
+     "lon": 27.558972,
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgP0PJI10vAc1_O9B5qiUP1My_2etV-ihSP7QbdKYEMoRGNYzpPbieEqAiGly_2oBGdm1wkyHQh5b08t5dgSb2SYQgF9xCyAmxaTUd5Rk",
+     "link": "https://www.google.com/travel/explore?hl=en&gl=us&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTMxagcIARIDQU1TGhUSCjIwMjctMDEtMDdyBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBkbHhq"
     }
    ]
   },
@@ -21973,9 +21940,297 @@
     "2026-11-05",
     391
    ]
+  ],
+  "AMS|0|week|economy|DUB|Dublin": [
+   [
+    "2026-11-06",
+    58
+   ]
+  ],
+  "AMS|0|week|economy|VLC|València": [
+   [
+    "2026-11-06",
+    88
+   ]
+  ],
+  "AMS|0|week|economy|SEN|London": [
+   [
+    "2026-11-06",
+    93
+   ]
+  ],
+  "AMS|0|week|economy|BRS|Bristol": [
+   [
+    "2026-11-06",
+    95
+   ]
+  ],
+  "AMS|0|week|economy|BRS|Bath": [
+   [
+    "2026-11-06",
+    95
+   ]
+  ],
+  "AMS|0|week|economy|MAN|Manchester": [
+   [
+    "2026-11-06",
+    99
+   ]
+  ],
+  "AMS|0|week|economy|VCE|Venice": [
+   [
+    "2026-11-06",
+    100
+   ]
+  ],
+  "AMS|0|week|economy|MXP|Milan": [
+   [
+    "2026-11-06",
+    101
+   ]
+  ],
+  "AMS|0|week|economy|PRG|Prague": [
+   [
+    "2026-11-06",
+    101
+   ]
+  ],
+  "AMS|0|week|economy|SPU|Split": [
+   [
+    "2026-11-06",
+    103
+   ]
+  ],
+  "AMS|0|week|economy|SVQ|Seville": [
+   [
+    "2026-11-06",
+    106
+   ]
+  ],
+  "AMS|0|week|economy|PMI|Palma": [
+   [
+    "2026-11-06",
+    106
+   ]
+  ],
+  "AMS|0|week|economy|NCE|Nice": [
+   [
+    "2026-11-06",
+    110
+   ]
+  ],
+  "AMS|0|week|economy|GVA|Geneva": [
+   [
+    "2026-11-06",
+    114
+   ]
+  ],
+  "AMS|0|week|economy|BCN|Barcelona": [
+   [
+    "2026-11-06",
+    115
+   ]
+  ],
+  "AMS|0|week|economy|NAP|Naples": [
+   [
+    "2026-11-06",
+    117
+   ]
+  ],
+  "AMS|0|week|economy|LIS|Lisbon": [
+   [
+    "2026-11-06",
+    125
+   ]
+  ],
+  "AMS|0|week|economy|OPO|Porto": [
+   [
+    "2026-11-06",
+    130
+   ]
+  ],
+  "AMS|0|week|economy|FAO|Faro": [
+   [
+    "2026-11-06",
+    130
+   ]
+  ],
+  "AMS|0|week|economy|SZG|Salzburg": [
+   [
+    "2026-11-06",
+    138
+   ]
+  ],
+  "AMS|0|week|economy|MAD|Madrid": [
+   [
+    "2026-11-06",
+    140
+   ]
+  ],
+  "AMS|0|week|economy|ATH|Athens": [
+   [
+    "2026-11-06",
+    140
+   ]
+  ],
+  "AMS|0|week|economy|SAW|Istanbul": [
+   [
+    "2026-11-06",
+    148
+   ]
+  ],
+  "AMS|0|week|economy|BER|Berlin": [
+   [
+    "2026-11-06",
+    160
+   ]
+  ],
+  "AMS|0|week|economy|CDG|Paris": [
+   [
+    "2026-11-06",
+    176
+   ]
+  ],
+  "AMS|0|week|economy|BUD|Budapest": [
+   [
+    "2026-11-06",
+    177
+   ]
+  ],
+  "AMS|0|week|economy|FCO|Rome": [
+   [
+    "2026-11-06",
+    179
+   ]
+  ],
+  "AMS|0|week|economy|MUC|Munich": [
+   [
+    "2026-11-06",
+    180
+   ]
+  ],
+  "AMS|0|week|economy|GRX|Granada": [
+   [
+    "2026-11-06",
+    188
+   ]
+  ],
+  "AMS|0|week|economy|RMO|Chișinău": [
+   [
+    "2026-11-06",
+    188
+   ]
+  ],
+  "AMS|0|week|economy|WAW|Warsaw": [
+   [
+    "2026-11-06",
+    190
+   ]
+  ],
+  "AMS|0|week|economy|HAM|Hamburg": [
+   [
+    "2026-11-06",
+    192
+   ]
+  ],
+  "AMS|0|week|economy|FLR|Florence": [
+   [
+    "2026-11-06",
+    194
+   ]
+  ],
+  "AMS|0|week|economy|AYT|Antalya": [
+   [
+    "2026-11-06",
+    196
+   ]
+  ],
+  "AMS|0|week|economy|VIE|Vienna": [
+   [
+    "2026-11-06",
+    200
+   ]
+  ],
+  "AMS|0|week|economy|KRK|Kraków": [
+   [
+    "2026-11-06",
+    200
+   ]
+  ],
+  "AMS|0|week|economy|DBV|Dubrovnik": [
+   [
+    "2026-11-06",
+    202
+   ]
+  ],
+  "AMS|0|week|economy|LJU|Ljubljana": [
+   [
+    "2026-11-06",
+    202
+   ]
+  ],
+  "AMS|0|week|economy|ZRH|Zürich": [
+   [
+    "2026-11-06",
+    208
+   ]
+  ],
+  "AMS|0|week|economy|ORK|Cork": [
+   [
+    "2026-11-06",
+    209
+   ]
+  ],
+  "AMS|0|week|economy|FRA|Frankfurt am Main": [
+   [
+    "2026-11-06",
+    217
+   ]
+  ],
+  "AMS|0|week|economy|ASR|Kayseri": [
+   [
+    "2026-11-06",
+    218
+   ]
+  ],
+  "AMS|0|week|economy|BOD|Bordeaux": [
+   [
+    "2026-11-06",
+    226
+   ]
+  ],
+  "AMS|0|week|economy|MRS|Marseille": [
+   [
+    "2026-11-06",
+    228
+   ]
+  ],
+  "AMS|0|week|economy|JTR|Santorini": [
+   [
+    "2026-11-06",
+    262
+   ]
+  ],
+  "AMS|0|week|economy|JMK|Mykonos": [
+   [
+    "2026-11-06",
+    280
+   ]
+  ],
+  "AMS|0|week|economy|XWG|Strasbourg": [
+   [
+    "2026-11-06",
+    300
+   ]
+  ],
+  "AMS|0|week|economy|MSQ|Minsk": [
+   [
+    "2026-11-06",
+    961
+   ]
   ]
  },
- "updated": "2026-11-05T13:39:31+00:00",
+ "updated": "2026-11-06T01:38:30+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR",
