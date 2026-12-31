@@ -6,7 +6,7 @@
  "adults": 1,
  "source": "Google Flights (SerpApi)",
  "demo": false,
- "updated": "2026-12-31T21:37:10+00:00",
+ "updated": "2026-12-31T21:40:23+00:00",
  "results": [
   {
    "key": "2027-01-13+14",
@@ -123,6 +123,110 @@
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAyLTEwagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMDNqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
   },
   {
+   "key": "2027-02-24+14",
+   "depart": "2027-02-24",
+   "return": "2027-03-10",
+   "nights": 14,
+   "checked": "2026-12-31T21:40:23+00:00",
+   "status": "ok",
+   "detail": null,
+   "price": 743,
+   "airlines": [
+    "China Eastern"
+   ],
+   "stops": 1,
+   "duration": 1015,
+   "layovers": [
+    {
+     "id": "PVG",
+     "name": "Shanghai Pudong International Airport",
+     "duration": 190,
+     "overnight": false
+    }
+   ],
+   "level": null,
+   "typical": null,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAyLTI0agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMTBqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
+   "key": "2027-02-24+21",
+   "depart": "2027-02-24",
+   "return": "2027-03-17",
+   "nights": 21,
+   "checked": "2026-12-31T21:40:23+00:00",
+   "status": "ok",
+   "detail": null,
+   "price": 755,
+   "airlines": [
+    "China Southern"
+   ],
+   "stops": 1,
+   "duration": 1895,
+   "layovers": [
+    {
+     "id": "CAN",
+     "name": "Guangzhou Baiyun International Airport",
+     "duration": 970,
+     "overnight": false
+    }
+   ],
+   "level": null,
+   "typical": null,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAyLTI0agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMTdqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
+   "key": "2027-03-03+14",
+   "depart": "2027-03-03",
+   "return": "2027-03-17",
+   "nights": 14,
+   "checked": "2026-12-31T21:40:23+00:00",
+   "status": "ok",
+   "detail": null,
+   "price": 755,
+   "airlines": [
+    "China Southern"
+   ],
+   "stops": 1,
+   "duration": 1895,
+   "layovers": [
+    {
+     "id": "CAN",
+     "name": "Guangzhou Baiyun International Airport",
+     "duration": 970,
+     "overnight": false
+    }
+   ],
+   "level": null,
+   "typical": null,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTAzagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMTdqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
+   "key": "2027-03-03+21",
+   "depart": "2027-03-03",
+   "return": "2027-03-24",
+   "nights": 21,
+   "checked": "2026-12-31T21:40:23+00:00",
+   "status": "ok",
+   "detail": null,
+   "price": 755,
+   "airlines": [
+    "China Southern"
+   ],
+   "stops": 1,
+   "duration": 1915,
+   "layovers": [
+    {
+     "id": "CAN",
+     "name": "Guangzhou Baiyun International Airport",
+     "duration": 1010,
+     "overnight": false
+    }
+   ],
+   "level": null,
+   "typical": null,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTAzagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMjRqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
    "key": "2027-03-10+14",
    "depart": "2027-03-10",
    "return": "2027-03-24",
@@ -175,6 +279,110 @@
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTEwagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMzFqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
   },
   {
+   "key": "2027-03-17+14",
+   "depart": "2027-03-17",
+   "return": "2027-03-31",
+   "nights": 14,
+   "checked": "2026-12-31T21:40:23+00:00",
+   "status": "ok",
+   "detail": null,
+   "price": 755,
+   "airlines": [
+    "China Southern"
+   ],
+   "stops": 1,
+   "duration": 1915,
+   "layovers": [
+    {
+     "id": "CAN",
+     "name": "Guangzhou Baiyun International Airport",
+     "duration": 1010,
+     "overnight": false
+    }
+   ],
+   "level": null,
+   "typical": null,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTE3agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMzFqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
+   "key": "2027-03-17+21",
+   "depart": "2027-03-17",
+   "return": "2027-04-07",
+   "nights": 21,
+   "checked": "2026-12-31T21:40:23+00:00",
+   "status": "ok",
+   "detail": null,
+   "price": 825,
+   "airlines": [
+    "China Southern"
+   ],
+   "stops": 1,
+   "duration": 1915,
+   "layovers": [
+    {
+     "id": "CAN",
+     "name": "Guangzhou Baiyun International Airport",
+     "duration": 1010,
+     "overnight": false
+    }
+   ],
+   "level": null,
+   "typical": null,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTE3agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMDdqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
+   "key": "2027-03-24+14",
+   "depart": "2027-03-24",
+   "return": "2027-04-07",
+   "nights": 14,
+   "checked": "2026-12-31T21:40:23+00:00",
+   "status": "ok",
+   "detail": null,
+   "price": 917,
+   "airlines": [
+    "XiamenAir"
+   ],
+   "stops": 1,
+   "duration": 2020,
+   "layovers": [
+    {
+     "id": "FOC",
+     "name": "Fuzhou Changle International Airport",
+     "duration": 1170,
+     "overnight": false
+    }
+   ],
+   "level": null,
+   "typical": null,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTI0agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMDdqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
+   "key": "2027-03-24+21",
+   "depart": "2027-03-24",
+   "return": "2027-04-14",
+   "nights": 21,
+   "checked": "2026-12-31T21:40:23+00:00",
+   "status": "ok",
+   "detail": null,
+   "price": 917,
+   "airlines": [
+    "XiamenAir"
+   ],
+   "stops": 1,
+   "duration": 2020,
+   "layovers": [
+    {
+     "id": "FOC",
+     "name": "Fuzhou Changle International Airport",
+     "duration": 1170,
+     "overnight": false
+    }
+   ],
+   "level": null,
+   "typical": null,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTI0agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMTRqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
    "key": "2027-04-14+14",
    "depart": "2027-04-14",
    "return": "2027-04-28",
@@ -225,6 +433,58 @@
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA0LTE0agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDUtMDVqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
+   "key": "2027-04-21+14",
+   "depart": "2027-04-21",
+   "return": "2027-05-05",
+   "nights": 14,
+   "checked": "2026-12-31T21:40:23+00:00",
+   "status": "ok",
+   "detail": null,
+   "price": 840,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "duration": 1090,
+   "layovers": [
+    {
+     "id": "HEL",
+     "name": "Helsinki Airport",
+     "duration": 150,
+     "overnight": false
+    }
+   ],
+   "level": null,
+   "typical": null,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA0LTIxagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDUtMDVqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
+   "key": "2027-04-21+21",
+   "depart": "2027-04-21",
+   "return": "2027-05-12",
+   "nights": 21,
+   "checked": "2026-12-31T21:40:23+00:00",
+   "status": "ok",
+   "detail": null,
+   "price": 840,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "duration": 1090,
+   "layovers": [
+    {
+     "id": "HEL",
+     "name": "Helsinki Airport",
+     "duration": 150,
+     "overnight": false
+    }
+   ],
+   "level": null,
+   "typical": null,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA0LTIxagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDUtMTJqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
   },
   {
    "key": "2027-05-12+14",
