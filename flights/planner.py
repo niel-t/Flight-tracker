@@ -86,11 +86,17 @@ def make_query(route: dict, cabin: str, depart: date, ret: date | None, currency
 
 
 def plan(routes: list[dict], latest: dict, today: date, budget: int, currency: str) -> list[Query]:
-    """Round-robin over every (route, cabin), taking the stalest trip of each in turn."""
+    """Picks this run's searches: first each route's own `searches_per_run` (if set), then round-robin over
+    every (route, cabin), the one searched longest ago first, so a small budget still reaches all of them.
+
+    Within a route and cabin the stalest trip goes first. Never-checked trips with several stay lengths
+    vary the length from date to date, so the whole window is covered before any date is repeated.
+    """
     queues = []
     for route in routes:
         route_trips = trips(route, today)
         day_index = {d: i for i, d in enumerate(sorted({d for _, d, _ in route_trips}))}
+        stays = {d: stay_lengths(route, d) for d in day_index}
         for cabin in route_cabins(route):
             calendar = latest.get("routes", {}).get(route["id"], {}).get(cabin, {}).get("calendar", {})
             items = []
@@ -98,12 +104,21 @@ def plan(routes: list[dict], latest: dict, today: date, budget: int, currency: s
                 row = calendar.get(key)
                 fresh = row and row.get("return_date") == (ret.isoformat() if ret else None)
                 checked = row["checked"] if fresh else ""
-                i, n = day_index[d], (ret - d).days if ret else 0
-                items.append((checked, (i % SPREAD, n, i // SPREAD), key, d, ret))
+                i, stay = day_index[d], stays[d].index((ret - d).days if ret else None)
+                items.append((checked, ((stay - i) % len(stays[d]), i % SPREAD, i // SPREAD), key, d, ret))
             items.sort(key=lambda x: x[:2])
             if items:
-                queues.append((route, cabin, [(k, d, r) for *_, k, d, r in items]))
+                last = max((row.get("checked", "") for row in calendar.values()), default="")
+                queues.append((last, route, cabin, [(k, d, r) for *_, k, d, r in items]))
+    queues = [q[1:] for q in sorted(queues, key=lambda q: q[0])]
     picked = []
+    for route in routes:
+        own = [q for q in queues if q[0] is route]
+        for i in range(int(route.get("searches_per_run", 0)) if own else 0):
+            _, cabin, queue = own[i % len(own)]
+            if queue and len(picked) < budget:
+                key, d, ret = queue.pop(0)
+                picked.append(make_query(route, cabin, d, ret, currency, key))
     while len(picked) < budget and any(q for *_, q in queues):
         for route, cabin, queue in queues:
             if queue and len(picked) < budget:

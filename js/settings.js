@@ -87,6 +87,8 @@ $("#route-form").addEventListener("submit", async e => {
     min_layover: el.min_layover.value, max_layover: el.max_layover.value, no_overnight: el.no_overnight.checked, avoid: el.avoid.value,
     targets: Object.fromEntries(cabins.filter(c => +el["tgt-" + c].value > 0).map(c => [c, +el["tgt-" + c].value])) }, f.dataset.id, f);
   if (typeof r === "string") return toast(r);
+  const old = config.routes.find(x => x.id === r.id) || {};
+  for (const k of ["target_only", "searches_per_run"]) if (old[k] != null) r[k] = old[k]; // set in routes.json only
   const btn = $("#r-save"); btn.disabled = true;
   try { await saveConfig(c => { c.routes = c.routes.map(x => x.id === r.id ? r : x); }, `Edit route ${r.from} → ${r.to}`); $("#dlg-route").close(); toast("Saved. A new check starts right away."); }
   catch (err) { toast(err.message); } finally { btn.disabled = false; }

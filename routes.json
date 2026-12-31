@@ -1,7 +1,7 @@
 {
  "settings": {
   "currency": "EUR",
-  "searches_per_run": 1,
+  "searches_per_run": 2,
   "drop_threshold_pct": 5,
   "stale_days": 14,
   "explore_per_run": 1,
@@ -55,6 +55,29 @@
    "targets": {
     "economy": 450
    }
+  },
+  {
+   "id": "ams-japan-2027",
+   "name": "Japan under €750",
+   "from": "AMS",
+   "to": "NRT,HND,KIX",
+   "trip": "return",
+   "date_mode": "flexible",
+   "depart_from": "2027-03-01",
+   "depart_to": "2027-10-31",
+   "length": "custom",
+   "nights_min": 14,
+   "nights_max": 21,
+   "cabins": [
+    "economy"
+   ],
+   "adults": 1,
+   "max_stops": null,
+   "targets": {
+    "economy": 749
+   },
+   "target_only": true,
+   "searches_per_run": 1
   }
  ]
 }

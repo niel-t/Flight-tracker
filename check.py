@@ -11,7 +11,7 @@ import os
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from flights.alerts import detect_drop, send_ntfy
+from flights.alerts import detect_drop, open_issue, send_ntfy
 from flights.explore import month_mismatch, plan_explore, prune_deals, slices, update_slice
 from flights.planner import plan, route_cabins, trips
 from flights.providers import CABIN_LABEL, DemoProvider, SerpApiProvider
@@ -156,7 +156,7 @@ def main() -> int:
                 points.append([now.isoformat(), best["price"]])
                 del points[:-MAX_HISTORY]
             target = (route.get("targets") or {}).get(cabin)
-            reason = detect_drop(prev, best["price"], target, threshold)
+            reason = detect_drop(prev, best["price"], target, threshold, bool(route.get("target_only")))
             if not reason:
                 continue
             alert = {
@@ -171,6 +171,9 @@ def main() -> int:
                 when = best["date"] + (f" – {best['return_date']}" if best.get("return_date") else "")
                 body = f"{reason}" + (f" (was {currency} {prev})" if prev else "") + f"\n{when}, {', '.join(best.get('airlines', []))}"
                 sent += send_ntfy(os.environ.get("NTFY_TOPIC", ""), title, body, best.get("url", ""))
+                if target and best["price"] <= target:
+                    issue = f"{body}\n\n[Open in Google Flights]({best.get('url', '')})\n\nPrices change quickly: check the fare before you book."
+                    sent += open_issue(os.environ.get("GITHUB_REPOSITORY", ""), os.environ.get("ISSUE_TOKEN", ""), title, issue)
 
     latest |= {"updated": now.isoformat(), "source": provider.name, "demo": provider.demo, "currency": currency}
     DATA.mkdir(exist_ok=True)

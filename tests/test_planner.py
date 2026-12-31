@@ -68,7 +68,21 @@ def test_weekend_trips_only_leave_on_chosen_weekdays():
 def test_flexible_plan_covers_stay_lengths_and_stores_keys():
     route = ROUTE | {"cabins": ["economy"], "nights_min": 6, "nights_max": 7}
     qs = plan([route], {}, TODAY, 40, "EUR")
-    # a spread of departure dates for the shortest stay first, then the next stay length
-    assert [q.key for q in qs[:4]] == ["2026-12-01+6", "2026-12-08+6", "2026-12-15+6", "2026-12-01+7"]
-    assert qs[3].return_ == date(2026, 12, 8)
+    # a spread of departure dates with varying stays; every date once before any date's next stay length
+    assert [q.key for q in qs[:4]] == ["2026-12-01+6", "2026-12-08+7", "2026-12-15+6", "2026-12-02+7"]
+    assert qs[1].return_ == date(2026, 12, 15)
+    assert len({q.depart for q in qs[:20]}) == 20
     assert len({q.key for q in qs}) == 40
+
+
+def test_small_budget_rotates_over_routes_and_cabins():
+    row = lambda day: {"2026-12-01": {"checked": f"2026-10-{day}T00:00:00+00:00", "return_date": "2026-12-11"}}
+    latest = {"routes": {"r": {"economy": {"calendar": row(20)}, "business": {"calendar": row(18)}}}}
+    assert plan([ROUTE], latest, TODAY, 1, "EUR")[0].cabin == "business"
+    assert plan([ROUTE, ROUTE | {"id": "new"}], latest, TODAY, 1, "EUR")[0].route_id == "new"
+
+
+def test_a_routes_own_searches_come_first():
+    own = ROUTE | {"id": "own", "cabins": ["economy"], "searches_per_run": 1}
+    latest = {"routes": {"own": {"economy": {"calendar": {"2026-12-01": {"checked": "2026-10-20T00:00:00+00:00", "return_date": "2026-12-11"}}}}}}
+    assert [q.route_id for q in plan([ROUTE, own], latest, TODAY, 2, "EUR")] == ["own", "r"]

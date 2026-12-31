@@ -148,7 +148,7 @@ function buildRoute(v, id, form) {
   };
   if (r.min_layover && r.max_layover && r.min_layover > r.max_layover) return "The shortest connection can't be longer than the longest layover.";
   if (r.depart_to < today()) return "These dates are in the past.";
-  if (tripsOf(r).length > 400) return "That's a lot of trips to search. Pick a shorter window or fewer trip lengths.";
+  if (tripsOf(r).length > 2000) return "That's a lot of trips to search. Pick a shorter window or fewer trip lengths.";
   return r;
 }
 async function trackRoute(r, btn) {

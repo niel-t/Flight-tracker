@@ -2,7 +2,7 @@ name: Check flights
 
 on:
   schedule:
-    - cron: "23 */12 * * *"  # 2x a day (GitHub may delay scheduled runs by some minutes)
+    - cron: "17 1,13 * * *"  # 2x a day (GitHub may delay scheduled runs by some minutes)
   workflow_dispatch:        # "Run workflow" button, and "Search now" on the dashboard
     inputs:
       explore_budget:
@@ -19,6 +19,7 @@ on:
 
 permissions:
   contents: write
+  issues: write   # opens an issue when a fare is below your target, so GitHub emails you
 
 concurrency:
   group: check-flights
@@ -44,6 +45,7 @@ jobs:
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          ISSUE_TOKEN: ${{ github.token }}
           EXPLORE_BUDGET: ${{ inputs.explore_budget }}
           SEARCH_BUDGET: ${{ inputs.search_budget }}
         run: |

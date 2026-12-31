@@ -23,7 +23,8 @@ has to run on your own computer.
    In this repo: *Settings → Secrets and variables → Actions → New repository secret*, name `SERPAPI_KEY`.
    Without it the tracker runs on **demo data** (made-up prices, clearly marked on the dashboard).
 2. **Phone alerts (optional).** Install the [ntfy](https://ntfy.sh) app, subscribe to a hard-to-guess topic name,
-   and add it as secret `NTFY_TOPIC`.
+   and add it as secret `NTFY_TOPIC`. Fares at or below a route's target also open a GitHub issue that mentions
+   you, so GitHub notifies you by email without any setup.
 3. **Dashboard.** *Settings → Pages*: deploy from branch `main`, folder `/ (root)`.
 4. **Live search** (recommended): set up the search service below, so the dashboard's Search button works and
    routes can be tracked straight from the site. Without it you can still connect a GitHub token in *⚙ Settings*.
@@ -73,10 +74,11 @@ There are two kinds of scheduled searches, both run twice a day by the *Check fl
 - **Photos.** Explore results come with Google's photo of each place. Places without one (and tracked routes) use
   the lead image of the place's Wikipedia article, looked up once in your browser.
 - **Tracked routes (Google Flights).** One search is one route, class and departure date. Each run checks the
-  stalest dates first, rotating over all routes and classes, so the price calendars fill in over time.
+  stalest dates first, rotating over all routes and classes, so the price calendars fill in over time. A route can
+  reserve searches for itself with `searches_per_run`.
 
-The budget is set in the dashboard's *Settings* (`explore_per_run` and `searches_per_run` in `routes.json`, 1 each
-by default). With 2 runs a day that is about **120 searches a month**, which leaves room on SerpApi's 250-search
+The budget is set in the dashboard's *Settings* (`explore_per_run` and `searches_per_run` in `routes.json`, now 1
+and 2). With 2 runs a day that is about **180 searches a month**, which leaves room on SerpApi's 250-search
 plan for the searches you run yourself (one credit per class and date; flexible dates check 5 dates; Explore is
 one credit). Settings shows the monthly total as you change it.
 
@@ -113,7 +115,9 @@ within that flexibility is tracked, and shown in a date grid like Google Flights
  // or: "nights": 7   or: "nights_min": 5, "nights_max": 9
  "cabins": ["economy"], "adults": 2, "max_stops": 0, "targets": {},
  // optional layover limits (minutes), sent to Google and checked again on the results:
- "min_layover": 60, "max_layover": 300, "no_overnight": true, "avoid": "LHR,CDG"
+ "min_layover": 60, "max_layover": 300, "no_overnight": true, "avoid": "LHR,CDG",
+ // optional: only alert at or below the target, and searches per run reserved for this route
+ "target_only": true, "searches_per_run": 1
 }
 ```
 
