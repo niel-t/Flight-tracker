@@ -1589,7 +1589,8 @@
       "return_date": "2027-03-28"
      }
     },
-    "cheapest": null
+    "cheapest": null,
+    "over_limit": null
    },
    "premium": {
     "calendar": {
@@ -2935,7 +2936,8 @@
       "return_date": "2027-03-28"
      }
     },
-    "cheapest": null
+    "cheapest": null,
+    "over_limit": null
    },
    "business": {
     "calendar": {
@@ -3844,7 +3846,8 @@
      ],
      "checked": "2026-12-31T22:27:07+00:00",
      "return_date": "2027-02-19"
-    }
+    },
+    "over_limit": null
    },
    "first": {
     "calendar": {
@@ -4683,9 +4686,93 @@
       ],
       "checked": "2026-10-26T19:06:10+00:00",
       "return_date": "2027-03-25"
+     },
+     "2027-02-05": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTA1KAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0xOSgBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIBHABmAEB&tfu=EgIIAQ",
+      "level": "typical",
+      "typical": [
+       8700,
+       13000
+      ],
+      "price": 12747,
+      "airlines": [
+       "British Airways"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+      "stops": 1,
+      "duration": 995,
+      "depart_time": "2027-02-05 07:00",
+      "arrive_time": "2027-02-06 07:35",
+      "layovers": [
+       {
+        "id": "LHR",
+        "name": "Heathrow Airport",
+        "duration": 105,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "LHR",
+        "flight": "BA 449",
+        "airline": "British Airways"
+       },
+       {
+        "from": "LHR",
+        "to": "HND",
+        "flight": "BA 7",
+        "airline": "British Airways"
+       }
+      ],
+      "checked": "2026-12-31T22:35:14+00:00",
+      "return_date": "2027-02-19"
      }
     },
-    "cheapest": null
+    "cheapest": {
+     "date": "2027-02-05",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTA1KAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0xOSgBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIBHABmAEB&tfu=EgIIAQ",
+     "level": "typical",
+     "typical": [
+      8700,
+      13000
+     ],
+     "price": 12747,
+     "airlines": [
+      "British Airways"
+     ],
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "stops": 1,
+     "duration": 995,
+     "depart_time": "2027-02-05 07:00",
+     "arrive_time": "2027-02-06 07:35",
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 105,
+       "overnight": false
+      }
+     ],
+     "legs": [
+      {
+       "from": "AMS",
+       "to": "LHR",
+       "flight": "BA 449",
+       "airline": "British Airways"
+      },
+      {
+       "from": "LHR",
+       "to": "HND",
+       "flight": "BA 7",
+       "airline": "British Airways"
+      }
+     ],
+     "checked": "2026-12-31T22:35:14+00:00",
+     "return_date": "2027-02-19"
+    },
+    "over_limit": null
    }
   },
   "ams-jfk": {
@@ -5471,7 +5558,8 @@
       "return_date": "2027-05-25"
      }
     },
-    "cheapest": null
+    "cheapest": null,
+    "over_limit": null
    },
    "business": {
     "calendar": {
@@ -6249,7 +6337,8 @@
       "return_date": "2027-05-25"
      }
     },
-    "cheapest": null
+    "cheapest": null,
+    "over_limit": null
    }
   },
   "ams-japan-2027": {
@@ -6878,6 +6967,79 @@
         }
        ]
       }
+     },
+     "2027-03-08+21": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTA4agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMjlqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "over_limit": {
+       "price": 755,
+       "airlines": [
+        "China Southern"
+       ],
+       "logo": "https://www.gstatic.com/flights/airline_logos/70px/CZ.png",
+       "stops": 1,
+       "duration": 1915,
+       "depart_time": "2027-03-08 21:40",
+       "arrive_time": "2027-03-10 13:35",
+       "layovers": [
+        {
+         "id": "CAN",
+         "name": "Guangzhou Baiyun International Airport",
+         "duration": 1010,
+         "overnight": false
+        }
+       ],
+       "legs": [
+        {
+         "from": "AMS",
+         "to": "CAN",
+         "flight": "CZ 308",
+         "airline": "China Southern"
+        },
+        {
+         "from": "CAN",
+         "to": "HND",
+         "flight": "CZ 385",
+         "airline": "China Southern"
+        }
+       ],
+       "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTA4agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMjlqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
+      },
+      "price": 933,
+      "airlines": [
+       "Etihad"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
+      "stops": 1,
+      "duration": 1090,
+      "depart_time": "2027-03-08 09:40",
+      "arrive_time": "2027-03-09 11:50",
+      "layovers": [
+       {
+        "id": "AUH",
+        "name": "Zayed International Airport",
+        "duration": 100,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "AUH",
+        "flight": "EY 44",
+        "airline": "Etihad"
+       },
+       {
+        "from": "AUH",
+        "to": "NRT",
+        "flight": "EY 800",
+        "airline": "Etihad"
+       }
+      ],
+      "checked": "2026-12-31T22:35:14+00:00",
+      "return_date": "2027-03-29"
      }
     },
     "cheapest": {
@@ -6979,7 +7141,7 @@
    }
   }
  },
- "updated": "2026-12-31T22:27:07+00:00",
+ "updated": "2026-12-31T22:35:14+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
