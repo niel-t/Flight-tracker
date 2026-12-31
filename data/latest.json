@@ -1589,37 +1589,7 @@
       "return_date": "2027-03-28"
      }
     },
-    "cheapest": {
-     "date": "2027-02-22",
-     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTIyKAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMy0wOCgBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIAXABmAEB&tfu=EgIIAQ",
-     "level": null,
-     "typical": null,
-     "price": 695,
-     "airlines": [
-      "Air India"
-     ],
-     "logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
-     "stops": 1,
-     "duration": 1520,
-     "depart_time": "2027-02-22 20:35",
-     "arrive_time": "2027-02-24 05:55",
-     "legs": [
-      {
-       "from": "AMS",
-       "to": "DEL",
-       "flight": "AI 156",
-       "airline": "Air India"
-      },
-      {
-       "from": "DEL",
-       "to": "HND",
-       "flight": "AI 358",
-       "airline": "Air India"
-      }
-     ],
-     "checked": "2026-10-26T14:58:06+00:00",
-     "return_date": "2027-03-08"
-    }
+    "cheapest": null
    },
    "premium": {
     "calendar": {
@@ -2965,37 +2935,7 @@
       "return_date": "2027-03-28"
      }
     },
-    "cheapest": {
-     "date": "2027-02-02",
-     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTAyKAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0xNigBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIAnABmAEB&tfu=EgIIAQ",
-     "level": null,
-     "typical": null,
-     "price": 1360,
-     "airlines": [
-      "ITA"
-     ],
-     "logo": "https://www.gstatic.com/flights/airline_logos/70px/AZ.png",
-     "stops": 1,
-     "duration": 2005,
-     "depart_time": "2027-02-02 17:55",
-     "arrive_time": "2027-02-04 11:20",
-     "legs": [
-      {
-       "from": "AMS",
-       "to": "FCO",
-       "flight": "AZ 109",
-       "airline": "ITA"
-      },
-      {
-       "from": "FCO",
-       "to": "HND",
-       "flight": "AZ 792",
-       "airline": "ITA"
-      }
-     ],
-     "checked": "2026-10-26T21:14:07+00:00",
-     "return_date": "2027-02-16"
-    }
+    "cheapest": null
    },
    "business": {
     "calendar": {
@@ -3825,38 +3765,85 @@
       ],
       "checked": "2026-10-26T19:06:10+00:00",
       "return_date": "2027-03-25"
+     },
+     "2027-02-05": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTA1KAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0xOSgBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIA3ABmAEB&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "price": 2601,
+      "airlines": [
+       "China Eastern"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
+      "stops": 1,
+      "duration": 1010,
+      "depart_time": "2027-02-05 20:00",
+      "arrive_time": "2027-02-06 20:50",
+      "layovers": [
+       {
+        "id": "PVG",
+        "name": "Shanghai Pudong International Airport",
+        "duration": 205,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "PVG",
+        "flight": "MU 772",
+        "airline": "China Eastern"
+       },
+       {
+        "from": "PVG",
+        "to": "HND",
+        "flight": "MU 575",
+        "airline": "China Eastern"
+       }
+      ],
+      "checked": "2026-12-31T22:27:07+00:00",
+      "return_date": "2027-02-19"
      }
     },
     "cheapest": {
-     "date": "2027-02-03",
-     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTAzKAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0xNygBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIA3ABmAEB&tfu=EgIIAQ",
+     "date": "2027-02-05",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTA1KAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0xOSgBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIA3ABmAEB&tfu=EgIIAQ",
      "level": null,
      "typical": null,
-     "price": 2305,
+     "price": 2601,
      "airlines": [
-      "Air India"
+      "China Eastern"
      ],
-     "logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
      "stops": 1,
-     "duration": 1520,
-     "depart_time": "2027-02-03 20:35",
-     "arrive_time": "2027-02-05 05:55",
+     "duration": 1010,
+     "depart_time": "2027-02-05 20:00",
+     "arrive_time": "2027-02-06 20:50",
+     "layovers": [
+      {
+       "id": "PVG",
+       "name": "Shanghai Pudong International Airport",
+       "duration": 205,
+       "overnight": false
+      }
+     ],
      "legs": [
       {
        "from": "AMS",
-       "to": "DEL",
-       "flight": "AI 156",
-       "airline": "Air India"
+       "to": "PVG",
+       "flight": "MU 772",
+       "airline": "China Eastern"
       },
       {
-       "from": "DEL",
+       "from": "PVG",
        "to": "HND",
-       "flight": "AI 358",
-       "airline": "Air India"
+       "flight": "MU 575",
+       "airline": "China Eastern"
       }
      ],
-     "checked": "2026-10-24T01:08:33+00:00",
-     "return_date": "2027-02-17"
+     "checked": "2026-12-31T22:27:07+00:00",
+     "return_date": "2027-02-19"
     }
    },
    "first": {
@@ -4698,40 +4685,7 @@
       "return_date": "2027-03-25"
      }
     },
-    "cheapest": {
-     "date": "2027-02-03",
-     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTAzKAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0xNygBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIBHABmAEB&tfu=EgIIAQ",
-     "level": "low",
-     "typical": [
-      8700,
-      13000
-     ],
-     "price": 8670,
-     "airlines": [
-      "British Airways"
-     ],
-     "logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
-     "stops": 1,
-     "duration": 1580,
-     "depart_time": "2027-02-03 21:15",
-     "arrive_time": "2027-02-05 07:35",
-     "legs": [
-      {
-       "from": "AMS",
-       "to": "LHR",
-       "flight": "BA 447",
-       "airline": "British Airways"
-      },
-      {
-       "from": "LHR",
-       "to": "HND",
-       "flight": "BA 7",
-       "airline": "British Airways"
-      }
-     ],
-     "checked": "2026-10-24T01:08:33+00:00",
-     "return_date": "2027-02-17"
-    }
+    "cheapest": null
    }
   },
   "ams-jfk": {
@@ -5517,37 +5471,7 @@
       "return_date": "2027-05-25"
      }
     },
-    "cheapest": {
-     "date": "2027-04-16",
-     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA0LTE2agcIARIDQU1TagcIARIDQlJVcgcIARIDSkZLcgcIARIDRVdSGjASCjIwMjctMDQtMjZqBwgBEgNKRktqBwgBEgNFV1JyBwgBEgNBTVNyBwgBEgNCUlVAAUgBcAGYAQE&tfu=EgIIAQ",
-     "level": null,
-     "typical": null,
-     "price": 455,
-     "airlines": [
-      "Scandinavian Airlines"
-     ],
-     "logo": "https://www.gstatic.com/flights/airline_logos/70px/SK.png",
-     "stops": 1,
-     "duration": 675,
-     "depart_time": "2027-04-16 10:20",
-     "arrive_time": "2027-04-16 15:35",
-     "legs": [
-      {
-       "from": "BRU",
-       "to": "CPH",
-       "flight": "SK 594",
-       "airline": "Scandinavian Airlines"
-      },
-      {
-       "from": "CPH",
-       "to": "JFK",
-       "flight": "SK 915",
-       "airline": "Scandinavian Airlines"
-      }
-     ],
-     "checked": "2026-10-23T13:00:44+00:00",
-     "return_date": "2027-04-26"
-    }
+    "cheapest": null
    },
    "business": {
     "calendar": {
@@ -6325,37 +6249,7 @@
       "return_date": "2027-05-25"
      }
     },
-    "cheapest": {
-     "date": "2027-04-23",
-     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA0LTIzagcIARIDQU1TagcIARIDQlJVcgcIARIDSkZLcgcIARIDRVdSGjASCjIwMjctMDUtMDNqBwgBEgNKRktqBwgBEgNFV1JyBwgBEgNBTVNyBwgBEgNCUlVAAUgDcAGYAQE&tfu=EgIIAQ",
-     "level": null,
-     "typical": null,
-     "price": 1605,
-     "airlines": [
-      "Icelandair"
-     ],
-     "logo": "https://www.gstatic.com/flights/airline_logos/70px/FI.png",
-     "stops": 1,
-     "duration": 660,
-     "depart_time": "2027-04-23 17:05",
-     "arrive_time": "2027-04-23 22:05",
-     "legs": [
-      {
-       "from": "AMS",
-       "to": "KEF",
-       "flight": "FI 507",
-       "airline": "Icelandair"
-      },
-      {
-       "from": "KEF",
-       "to": "JFK",
-       "flight": "FI 619",
-       "airline": "Icelandair"
-      }
-     ],
-     "checked": "2026-10-23T18:58:14+00:00",
-     "return_date": "2027-05-03"
-    }
+    "cheapest": null
    }
   },
   "ams-japan-2027": {
@@ -6889,12 +6783,90 @@
       "typical": null,
       "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTEwLTEzagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMTEtMDNqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ",
       "return_date": "2027-11-03"
+     },
+     "2027-03-01+14": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTAxagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMTVqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "price": 755,
+      "airlines": [
+       "China Southern"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/CZ.png",
+      "stops": 1,
+      "duration": 1895,
+      "depart_time": "2027-03-01 21:40",
+      "arrive_time": "2027-03-03 13:15",
+      "layovers": [
+       {
+        "id": "CAN",
+        "name": "Guangzhou Baiyun International Airport",
+        "duration": 970,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "CAN",
+        "flight": "CZ 308",
+        "airline": "China Southern"
+       },
+       {
+        "from": "CAN",
+        "to": "NRT",
+        "flight": "CZ 8101",
+        "airline": "China Southern"
+       }
+      ],
+      "checked": "2026-12-31T22:27:07+00:00",
+      "return_date": "2027-03-15"
      }
+    },
+    "cheapest": {
+     "date": "2027-03-01",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTAxagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMTVqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ",
+     "level": null,
+     "typical": null,
+     "price": 755,
+     "airlines": [
+      "China Southern"
+     ],
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/CZ.png",
+     "stops": 1,
+     "duration": 1895,
+     "depart_time": "2027-03-01 21:40",
+     "arrive_time": "2027-03-03 13:15",
+     "layovers": [
+      {
+       "id": "CAN",
+       "name": "Guangzhou Baiyun International Airport",
+       "duration": 970,
+       "overnight": false
+      }
+     ],
+     "legs": [
+      {
+       "from": "AMS",
+       "to": "CAN",
+       "flight": "CZ 308",
+       "airline": "China Southern"
+      },
+      {
+       "from": "CAN",
+       "to": "NRT",
+       "flight": "CZ 8101",
+       "airline": "China Southern"
+      }
+     ],
+     "checked": "2026-12-31T22:27:07+00:00",
+     "return_date": "2027-03-15"
     }
    }
   }
  },
- "updated": "2026-11-06T01:38:30+00:00",
+ "updated": "2026-12-31T22:27:07+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
