@@ -123,7 +123,7 @@ const routeSig = x => JSON.stringify([x.from, x.to, x.trip, x.depart_from, x.dep
 /** "max 1 stop · layovers 1h–5h · no overnight · avoiding LHR", or "" without limits. */
 const limitsTxt = r => [
   r.max_stops != null && (r.max_stops === 0 ? "non-stop" : `max ${plural(r.max_stops, "stop")}`),
-  (r.min_layover || r.max_layover) && `layovers ${r.min_layover ? dur(r.min_layover) : "any"}–${r.max_layover ? dur(r.max_layover) : "any"}`,
+  (r.min_layover || r.max_layover) && (!r.min_layover ? `layovers up to ${dur(r.max_layover)}` : !r.max_layover ? `layovers from ${dur(r.min_layover)}` : `layovers ${dur(r.min_layover)}–${dur(r.max_layover)}`),
   r.no_overnight && "no overnight layovers", r.avoid && `avoiding ${r.avoid.replace(/,/g, ", ")}`,
 ].filter(Boolean).join(" · ");
 const routeTitle = r => r.name || `${cityOf(r.from)} → ${cityOf(r.to)}`;

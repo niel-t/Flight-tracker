@@ -13,8 +13,8 @@ from pathlib import Path
 
 from flights.alerts import detect_drop, open_issue, send_ntfy
 from flights.explore import month_mismatch, plan_explore, prune_deals, slices, update_slice
-from flights.planner import plan, route_cabins, trips
-from flights.providers import CABIN_LABEL, DemoProvider, SerpApiProvider
+from flights.planner import make_query, plan, route_cabins, trips
+from flights.providers import CABIN_LABEL, DemoProvider, SerpApiProvider, apply_limits
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
@@ -43,7 +43,8 @@ def prune(latest: dict, routes: list[dict], today: date):
         kept[route["id"]] = {}
         for cabin in route_cabins(route):
             entry = old.get(cabin, {})
-            entry["calendar"] = {d: row for d, row in entry.get("calendar", {}).items() if d in valid}
+            limits = make_query(route, cabin, today, None, "")
+            entry["calendar"] = {d: apply_limits(row, limits) for d, row in entry.get("calendar", {}).items() if d in valid}
             kept[route["id"]][cabin] = entry
     latest["routes"] = kept
 
@@ -55,6 +56,24 @@ def cheapest(calendar: dict, now: datetime, stale_days: int) -> dict | None:
         return None
     key, r = min(rows, key=lambda x: (x[1]["price"], x[0]))
     return {"date": key.split("+")[0]} | {k: v for k, v in r.items() if k != "status"}
+
+
+def cheapest_over_limit(calendar: dict, best: dict | None, now: datetime, stale_days: int) -> dict | None:
+    """The cheapest trip outside the route's layover limits, if it beats the cheapest one within them."""
+    over = {k: r | r["over_limit"] | {"status": "ok"} for k, r in calendar.items() if r.get("over_limit")}
+    trip = cheapest(over, now, stale_days)
+    return trip if trip and (not best or trip["price"] < best["price"]) else None
+
+
+def layovers_text(best: dict) -> str:
+    def part(label, lays):
+        return f"{label}: " + (", ".join(f"{(x['duration'] or 0) // 60}h{(x['duration'] or 0) % 60:02d} in {x['id']}" for x in lays) or "non-stop")
+    out = [part("Outbound layover", best.get("layovers") or [])]
+    if best.get("return_layovers") is not None:
+        out.append(part("Return layover", best["return_layovers"]))
+    elif best.get("return_date"):
+        out.append("Return layover not checked: look at it before you book")
+    return "\n".join(out)
 
 
 def route_name(route: dict) -> str:
@@ -149,6 +168,7 @@ def main() -> int:
             prev = (entry.get("cheapest") or {}).get("price")
             best = cheapest(entry["calendar"], now, stale_days)
             entry["cheapest"] = best
+            entry["over_limit"] = cheapest_over_limit(entry["calendar"], best, now, stale_days)
             if not best:
                 continue
             points = history.setdefault(route["id"], {}).setdefault(cabin, [])
@@ -169,7 +189,7 @@ def main() -> int:
             if not provider.demo:
                 title = f"✈ {route_name(route)} {CABIN_LABEL[cabin]}: {currency} {best['price']}"
                 when = best["date"] + (f" – {best['return_date']}" if best.get("return_date") else "")
-                body = f"{reason}" + (f" (was {currency} {prev})" if prev else "") + f"\n{when}, {', '.join(best.get('airlines', []))}"
+                body = f"{reason}" + (f" (was {currency} {prev})" if prev else "") + f"\n{when}, {', '.join(best.get('airlines', []))}\n{layovers_text(best)}"
                 sent += send_ntfy(os.environ.get("NTFY_TOPIC", ""), title, body, best.get("url", ""))
                 if target and best["price"] <= target:
                     issue = f"{body}\n\n[Open in Google Flights]({best.get('url', '')})\n\nPrices change quickly: check the fare before you book."

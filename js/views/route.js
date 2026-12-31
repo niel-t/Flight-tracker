@@ -29,6 +29,7 @@ function viewRoute(params) {
       <div class="row" style="align-items:baseline;gap:12px;margin-top:2px"><span class="big-price">${money(best?.price)}</span>${levelBadge(best)}</div>
       <div class="ink2" style="margin-top:4px">${best ? `${fmtDay(best.date)}${best.return_date ? ` – ${fmtDay(best.return_date)}` : ""} · ${esc((best.airlines || []).join(", "))} · ${stopsTxt(best.stops)}${best.layovers?.length ? ` (${esc(layoverTxt(best.layovers))})` : ""}` : "Not found yet. The first prices arrive after the next scheduled run."}</div>
       ${insight(best)}
+      ${overLimitNote(e.over_limit, r)}
     </div>
     <div class="card card-pad stats">
       <div class="stat"><div class="k">Lowest seen</div><div class="v">${money(low)}</div><div class="k">${pts.length ? `since ${fmtDate(pts[0][0])}` : "–"}</div></div>
@@ -49,8 +50,13 @@ function viewRoute(params) {
   </section>
 
   <section class="section">
-    <div class="section-head"><div><h2>${cur.date ? "Selected date & cheapest options" : "Cheapest options"}</h2><p class="small ink2">Prices include taxes and fees for ${plural(+r.adults || 1, "passenger")}. Book on Google Flights.</p></div></div>
+    <div class="section-head"><div><h2>${cur.date ? "Selected date & cheapest options" : "Cheapest options"}</h2><p class="small ink2">Prices include taxes and fees for ${plural(+r.adults || 1, "passenger")}. Book on Google Flights.${hasLimits(r) && r.trip !== "oneway" ? " Your layover limits are checked on the outbound flight, and on the return once a fare reaches your target." : ""}</p></div></div>
     <div class="card" style="overflow:hidden" id="d-results"></div>
+  </section>
+
+  <section class="section" id="d-over" hidden>
+    <div class="section-head"><div><h2>Cheaper, but outside your layover limits</h2><p class="small ink2">Not used for your alerts or the lowest price.</p></div></div>
+    <div class="card" style="overflow:hidden" id="d-over-list"></div>
   </section>
 
   <section class="section">
@@ -66,9 +72,10 @@ function afterRoute() {
     if (!cabinsOf(r).includes(b.dataset.v)) return toast(`${CABIN_NAME[b.dataset.v]} isn't tracked on this route. Use Edit to add it.`);
     location.hash = `#/route/${encodeURIComponent(r.id)}/${b.dataset.v}`; };
   onSeg($("#d-chart-mode"), v => { ui.chart = v; store.set("chart", v); drawChart(r); });
-  drawChart(r); drawResults(r); drawHistory(r);
+  drawChart(r); drawResults(r); drawOverLimit(r); drawHistory(r);
 }
 
+const noFareTxt = v => !v ? "not checked yet" : v.over_limit ? `only outside your layover limits (${money(v.over_limit.price)}, ${allLayovers(v.over_limit)})` : "no flights";
 function chartHint(r) {
   if (r.trip === "oneway") return "One-way fares. Select a date to see its flight.";
   if (singleStay(r)) return `Round trip with ${r.nights} nights away. Select a date to see its flight.`;
@@ -103,7 +110,7 @@ function drawChart(r) {
       const y = Y(v), h = H - B - y;
       s += `<path class="bar" data-d="${d}" tabindex="0" role="button" aria-label="${fmtDay(d)}: ${money(v)}" d="M${x},${H - B}V${y + 5}q0,-5 5,-5h${bw - 10}q5,0 5,5V${H - B}z" fill="${isBest ? "#34a853" : sel ? "var(--bar-hover)" : "var(--bar)"}"/>`;
       if (isBest) s += `<text x="${x + bw / 2}" y="${y - 8}" text-anchor="middle" font-size="11" font-weight="700" fill="var(--good)">${money(v)}</text>`;
-    } else s += `<rect x="${x}" y="${H - B - 4}" width="${bw}" height="4" rx="2" fill="var(--bar-empty)"><title>${fmtDay(d)}: ${cal[d] ? "no flights" : "not checked yet"}</title></rect>`;
+    } else s += `<rect x="${x}" y="${H - B - 4}" width="${bw}" height="4" rx="2" fill="var(--bar-empty)"><title>${fmtDay(d)}: ${noFareTxt(cal[d])}</title></rect>`;
     if (sel) s += `<rect x="${x - 3}" y="${T - 6}" width="${bw + 6}" height="${H - B - T + 10}" rx="8" fill="none" stroke="var(--ink)" stroke-width="1.5"/>`;
     const dow = dt.getUTCDay();
     s += `<text x="${x + bw / 2}" y="${H - B + 15}" text-anchor="middle" font-size="11" fill="${dow === 0 || dow === 6 ? "var(--ink-2)" : "var(--muted)"}">${dt.getUTCDate()}</text>`;
@@ -167,7 +174,7 @@ function drawGrid(r, el, cal, best) {
     const t = trips.find(x => x.date === d && (useRet ? x.ret === rv : x.n === rv));
     if (!t) return `<td class="gx"></td>`;
     const v = cal[t.key];
-    if (!v?.price) return `<td class="g0" title="${fmtDay(d)} – ${fmtDay(t.ret)}: ${v ? "no flights" : "not checked yet"}">${v ? "×" : "·"}</td>`;
+    if (!v?.price) return `<td class="g0" title="${fmtDay(d)} – ${fmtDay(t.ret)}: ${noFareTxt(v)}">${v ? "×" : "·"}</td>`;
     const s = step(v.price), light = dark ? s <= 4 : s >= 5;
     return `<td><button type="button" class="gc ${light ? "dark" : "light"} ${best && best.date === d && best.return_date === t.ret ? "best" : ""} ${cur.date === t.key ? "sel" : ""}" data-k="${t.key}" style="background:var(--seq-${s})"
       aria-label="${fmtDay(d)} to ${fmtDay(t.ret)}: ${money(v.price)}">${compact(v.price)}</button></td>`;
@@ -186,19 +193,32 @@ function drawResults(r) {
   rows = rows.slice(0, 10).map(([k, v]) => [k.slice(0, 10), v, k]);
   const el = $("#d-results");
   if (!rows.length) { el.innerHTML = `<div class="empty"><p>No fares found yet.</p></div>`; return; }
-  el.innerHTML = rows.map(([d, v, k], i) => {
+  el.innerHTML = rows.map(([d, v, k], i) => resultRow(r, d, v, k, i)).join("");
+}
+/** Trips outside the layover limits that are cheaper than what fits them on the same dates. */
+function drawOverLimit(r) {
+  const cal = entry(r.id, cur.cabin).calendar || {};
+  const rows = Object.entries(cal).filter(([, v]) => v.over_limit && (!v.price || v.over_limit.price < v.price)).sort((a, b) => a[1].over_limit.price - b[1].over_limit.price).slice(0, 10);
+  $("#d-over").hidden = !rows.length;
+  $("#d-over-list").innerHTML = rows.map(([k, v]) => resultRow(r, k.slice(0, 10), { ...v, ...v.over_limit }, k, -1, true)).join("");
+}
+/** "16h 50m in CAN" plus the return's layovers when known. */
+const allLayovers = v => [layoverTxt(v.layovers), v.return_layovers?.length && `return ${layoverTxt(v.return_layovers)}`].filter(Boolean).join(" · ");
+const overBadge = v => `<span class="badge warn" style="white-space:normal">⚠ Layover ${esc(allLayovers(v))}</span>`;
+const overLimitNote = (o, r) => o ? `<div style="margin-top:12px" class="small">${overBadge(o)} <span class="ink2">Cheaper outside your limits: <b>${money(o.price)}</b>, ${fmtDay(o.date)}${o.return_date ? ` – ${fmtDay(o.return_date)}` : ""}, ${esc((o.airlines || []).join(", "))}</span></div>` : "";
+const hasLimits = r => !!(r.min_layover || r.max_layover || r.no_overnight || r.avoid);
+function resultRow(r, d, v, k, i, over) {
     const legs = v.legs || [], from = legs[0]?.from || r.from.split(",")[0], to = legs[legs.length - 1]?.to || r.to.split(",")[0];
     const isSel = cur.date && (cur.date === k || cur.date === d) && i === 0;
     const nights = v.return_date ? daysBetween(d, v.return_date) : null;
     return `<a class="res-row ${isSel ? "sel" : ""}" href="${esc(v.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">
         ${airlineLogo(v)}
         <span><b class="num">${!hhmm(v.depart_time) ? fmtDay(d) : hhmm(v.arrive_time) ? `${hhmm(v.depart_time)} – ${hhmm(v.arrive_time)}${plusDays(v.depart_time, v.arrive_time)}` : `Departs ${hhmm(v.depart_time)}`}</b><br>
-          <span class="small ink2">${fmtDay(d)}${v.return_date ? ` → ${fmtDay(v.return_date)}` : ""} · ${esc((v.airlines || []).join(", "))}</span></span>
+          <span class="small ink2">${fmtDay(d)}${v.return_date ? ` → ${fmtDay(v.return_date)}` : ""} · ${esc((v.airlines || []).join(", "))}</span>${over ? `<br>${overBadge(v)}` : ""}</span>
         <span class="c3"><b>${dur(v.duration) || "–"}</b><br><span class="small ink2">${esc(from)}–${esc(to)}</span></span>
-        <span class="c4"><b>${stopsTxt(v.stops)}</b><br><span class="small ink2">${[v.layovers?.length ? esc(layoverTxt(v.layovers)) : legs.length > 1 ? esc(legs.slice(0, -1).map(l => l.to).join(", ")) : "", `checked ${ago(v.checked)}`].filter(Boolean).join(" · ")}</span></span>
+        <span class="c4"><b>${stopsTxt(v.stops)}</b><br><span class="small ink2">${[v.layovers?.length ? esc(allLayovers(v)) : legs.length > 1 ? esc(legs.slice(0, -1).map(l => l.to).join(", ")) : "", `checked ${ago(v.checked)}`].filter(Boolean).join(" · ")}</span></span>
         <span style="text-align:right"><b class="num ${v.price === entry(r.id, cur.cabin).cheapest?.price ? "down" : ""}" style="font-size:18px">${money(v.price)}</b><br><span class="small ink2">${v.return_date ? `round trip · ${plural(nights, "night")}` : "one way"} ${icon("ext", "i xs")}</span></span>
       </a>`;
-  }).join("");
 }
 
 function drawHistory(r) {

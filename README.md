@@ -114,7 +114,7 @@ within that flexibility is tracked, and shown in a date grid like Google Flights
  "length": "weekend", "weekdays": [3, 4], "nights_min": 2, "nights_max": 3,   // leave Thu/Fri, 2–3 nights
  // or: "nights": 7   or: "nights_min": 5, "nights_max": 9
  "cabins": ["economy"], "adults": 2, "max_stops": 0, "targets": {},
- // optional layover limits (minutes), sent to Google and checked again on the results:
+ // optional layover limits (minutes); cheaper trips outside them are shown separately and never alert:
  "min_layover": 60, "max_layover": 300, "no_overnight": true, "avoid": "LHR,CDG",
  // optional: only alert at or below the target, and searches per run reserved for this route
  "target_only": true, "searches_per_run": 1
@@ -123,6 +123,9 @@ within that flexibility is tracked, and shown in a date grid like Google Flights
 
 The results page filters on the same things without a new search: stops, connection time, longest layover,
 overnight layovers and connecting airports. Tracking a search from there keeps those filters as the route's limits.
+
+Google's first answer only has the outbound layovers. When a fare reaches a route's target, the tracker spends up
+to 2 extra searches to check the return flight against the limits before it alerts.
 
 One-way trips use `"trip": "oneway"` and leave out the return/nights fields. Settings:
 

@@ -21,6 +21,11 @@ function viewTracked(params) {
   </div></div>`;
 }
 
+/** "€755 with 16h 50m in CAN" when a cheaper fare falls outside the route's layover limits. */
+function overTxt(r) {
+  const o = cabinsOf(r).map(c => entry(r.id, c).over_limit).filter(Boolean).sort((a, b) => a.price - b.price)[0];
+  return o ? `<br><span class="tiny lay-warn">⚠ ${money(o.price)} with ${esc(allLayovers(o))}</span>` : "";
+}
 function routesTable() {
   if (!config.routes.length) return emptyState("🔔", "You're not tracking any routes yet", "Search for flights or pick a destination in Explore, then click <b>Track</b>.", `<a class="btn btn-primary" href="#/">${icon("search", "i sm")} Search flights</a>`);
   return `<div class="card" style="overflow:hidden"><table class="list-table">
@@ -35,7 +40,7 @@ function routesTable() {
           const b = per[c], tgt = r.targets?.[c];
           return `<td class="r hide-sm"><a href="#/route/${encodeURIComponent(r.id)}/${c}" class="num ${tgt && b && b.price <= tgt ? "down" : ""}" style="color:inherit;font-weight:600">${b ? money(b.price) : "…"}</a>${b?.level === "low" ? `<br><span class="tiny down">low</span>` : ""}</td>`;
         }).join("")}
-        <td class="r">${low ? `<b class="num" style="font-size:17px">${money(low[1].price)}</b><br><span class="tiny muted">${CABIN_SHORT[low[0]]}</span>` : `<span class="small muted">Waiting</span>`}</td>
+        <td class="r">${low ? `<b class="num" style="font-size:17px">${money(low[1].price)}</b><br><span class="tiny muted">${CABIN_SHORT[low[0]]}</span>${overTxt(r)}` : `<span class="small muted">Waiting</span>${overTxt(r)}`}</td>
         <td class="r"><button class="btn-ghost icon-btn" data-edit="${esc(r.id)}" aria-label="Edit ${esc(routeTitle(r))}">${icon("edit", "i sm")}</button></td>
       </tr>`;
     }).join("")}</tbody></table></div>`;

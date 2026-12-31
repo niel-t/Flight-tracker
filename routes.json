@@ -77,7 +77,8 @@
     "economy": 749
    },
    "target_only": true,
-   "searches_per_run": 1
+   "searches_per_run": 1,
+   "max_layover": 300
   }
  ]
 }

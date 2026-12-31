@@ -82,6 +82,7 @@ def make_query(route: dict, cabin: str, depart: date, ret: date | None, currency
         max_layover=route.get("max_layover"),
         no_overnight=bool(route.get("no_overnight")),
         avoid=",".join(c.strip().upper() for c in str(route.get("avoid") or "").split(",") if c.strip()),
+        target=(route.get("targets") or {}).get(cabin),
     )
 
 
