@@ -80,6 +80,15 @@ def route_name(route: dict) -> str:
     return route.get("name") or f"{route['from']} → {route['to']}"
 
 
+def test_alert() -> int:
+    title = "✈ Test alert from Flight Tracker"
+    body = "This is a test, not a real fare. Alerts for fares below your target arrive the same way. You can close this issue."
+    phone = send_ntfy(os.environ.get("NTFY_TOPIC", ""), title, body)
+    issue = open_issue(os.environ.get("GITHUB_REPOSITORY", ""), os.environ.get("ISSUE_TOKEN", ""), title, body)
+    log.info("Phone notification: %s. GitHub issue: %s.", "sent" if phone else "not sent (NTFY_TOPIC not set?)", "opened" if issue else "failed")
+    return 0 if issue else 1
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--demo", action="store_true", help="use made-up prices instead of Google Flights")
@@ -87,7 +96,10 @@ def main() -> int:
     ap.add_argument("--budget", type=int, help="number of searches this run (default: settings.searches_per_run)")
     ap.add_argument("--explore-budget", type=int, help="number of Explore searches this run (default: settings.explore_per_run)")
     ap.add_argument("--now", help=argparse.SUPPRESS)  # ISO time, for tests and seeding demo history
+    ap.add_argument("--test-alert", action="store_true", help="send a test alert (ntfy and GitHub issue) and stop")
     args = ap.parse_args()
+    if args.test_alert:
+        return test_alert()
 
     config = load(ROOT / "routes.json", {})
     settings = config.get("settings", {})
