@@ -78,7 +78,7 @@ There are two kinds of scheduled searches, both run once a day by the *Check fli
   reserve searches for itself with `searches_per_run`.
 
 The budget is set in the dashboard's *Settings* (`explore_per_run` and `searches_per_run` in `routes.json`, now 1
-and 2). With 1 run a day that is about **90 searches a month**, which leaves room on SerpApi's 250-search
+and 4). With 1 run a day that is about **150 searches a month**, which leaves room on SerpApi's 250-search
 plan for the searches you run yourself (one credit per class and date; flexible dates check 5 dates; Explore is
 one credit). Settings shows the monthly total as you change it.
 
