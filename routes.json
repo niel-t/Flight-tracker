@@ -77,8 +77,8 @@
    "max_stops": null,
    "targets": {
     "economy": 749,
-    "premium": 999,
-    "business": 1849
+    "premium": 1400,
+    "business": 2300
    },
    "target_only": true,
    "searches_per_run": 3,
