@@ -5556,9 +5556,86 @@
       ],
       "checked": "2026-10-26T19:06:10+00:00",
       "return_date": "2027-05-25"
+     },
+     "2027-05-22": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA1LTIyagcIARIDQU1TagcIARIDQlJVcgcIARIDSkZLcgcIARIDRVdSGjASCjIwMjctMDYtMDFqBwgBEgNKRktqBwgBEgNFV1JyBwgBEgNBTVNyBwgBEgNCUlVAAUgBcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "price": 472,
+      "airlines": [
+       "Aer Lingus"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/EI.png",
+      "stops": 1,
+      "duration": 705,
+      "depart_time": "2027-05-22 10:20",
+      "arrive_time": "2027-05-22 16:05",
+      "layovers": [
+       {
+        "id": "DUB",
+        "name": "Dublin Airport",
+        "duration": 130,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "BRU",
+        "to": "DUB",
+        "flight": "EI 631",
+        "airline": "Aer Lingus"
+       },
+       {
+        "from": "DUB",
+        "to": "EWR",
+        "flight": "EI 101",
+        "airline": "Aer Lingus"
+       }
+      ],
+      "checked": "2027-01-01T08:28:42+00:00",
+      "return_date": "2027-06-01"
      }
     },
-    "cheapest": null,
+    "cheapest": {
+     "date": "2027-05-22",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA1LTIyagcIARIDQU1TagcIARIDQlJVcgcIARIDSkZLcgcIARIDRVdSGjASCjIwMjctMDYtMDFqBwgBEgNKRktqBwgBEgNFV1JyBwgBEgNBTVNyBwgBEgNCUlVAAUgBcAGYAQE&tfu=EgIIAQ",
+     "level": null,
+     "typical": null,
+     "price": 472,
+     "airlines": [
+      "Aer Lingus"
+     ],
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/EI.png",
+     "stops": 1,
+     "duration": 705,
+     "depart_time": "2027-05-22 10:20",
+     "arrive_time": "2027-05-22 16:05",
+     "layovers": [
+      {
+       "id": "DUB",
+       "name": "Dublin Airport",
+       "duration": 130,
+       "overnight": false
+      }
+     ],
+     "legs": [
+      {
+       "from": "BRU",
+       "to": "DUB",
+       "flight": "EI 631",
+       "airline": "Aer Lingus"
+      },
+      {
+       "from": "DUB",
+       "to": "EWR",
+       "flight": "EI 101",
+       "airline": "Aer Lingus"
+      }
+     ],
+     "checked": "2027-01-01T08:28:42+00:00",
+     "return_date": "2027-06-01"
+    },
     "over_limit": null
    },
    "business": {
@@ -7040,6 +7117,45 @@
       ],
       "checked": "2026-12-31T22:35:14+00:00",
       "return_date": "2027-03-29"
+     },
+     "2027-03-15+20": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTE1agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMDRqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "price": 912,
+      "airlines": [
+       "China Eastern"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
+      "stops": 1,
+      "duration": 1010,
+      "depart_time": "2027-03-15 20:00",
+      "arrive_time": "2027-03-16 20:50",
+      "layovers": [
+       {
+        "id": "PVG",
+        "name": "Shanghai Pudong International Airport",
+        "duration": 205,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "PVG",
+        "flight": "MU 772",
+        "airline": "China Eastern"
+       },
+       {
+        "from": "PVG",
+        "to": "HND",
+        "flight": "MU 575",
+        "airline": "China Eastern"
+       }
+      ],
+      "checked": "2027-01-01T08:28:42+00:00",
+      "return_date": "2027-04-04"
      }
     },
     "cheapest": {
@@ -7141,7 +7257,7 @@
    }
   }
  },
- "updated": "2026-12-31T22:35:14+00:00",
+ "updated": "2027-01-01T08:28:42+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
