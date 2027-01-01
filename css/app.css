@@ -245,8 +245,10 @@ footer.foot .wrap { display: flex; gap: 16px; justify-content: space-between; fl
 .month-tile .txt { display: flex; flex-direction: column; gap: 2px; padding: 10px 14px 12px; }
 .month-tile .p { font-size: 20px; font-weight: 750; font-variant-numeric: tabular-nums; margin-top: 2px; }
 .with-thumb { display: flex; align-items: center; gap: 12px; }
-.thumb { position: relative; flex: none; width: 48px; height: 48px; border-radius: 10px; overflow: hidden; }
-.thumb.lg { width: 64px; height: 64px; border-radius: 14px; box-shadow: 0 0 0 2px var(--band-line); }
+.thumb { position: relative; flex: none; width: 72px; height: 54px; border-radius: 10px; overflow: hidden; }
+.thumb.lg { width: 168px; height: 118px; border-radius: 16px; box-shadow: 0 0 0 2px var(--band-line), 0 8px 24px rgba(0,0,0,.3); }
+.with-thumb:has(> .lg) { gap: 20px; }
+@media (max-width: 640px) { .thumb { width: 56px; height: 48px; } .thumb.lg { width: 104px; height: 104px; } .with-thumb:has(> .lg) { gap: 14px; } }
 
 .list-table { width: 100%; border-collapse: collapse; }
 .list-table th { text-align: left; font-size: 12px; font-weight: 650; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; padding: 10px 16px; border-bottom: 1px solid var(--border); }
