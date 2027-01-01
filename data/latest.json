@@ -7307,6 +7307,79 @@
       ],
       "checked": "2027-01-01T09:07:17+00:00",
       "return_date": "2027-04-10"
+     },
+     "2027-03-29+18": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTI5agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMTZqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "over_limit": {
+       "price": 896,
+       "airlines": [
+        "China Southern"
+       ],
+       "logo": "https://www.gstatic.com/flights/airline_logos/70px/CZ.png",
+       "stops": 1,
+       "duration": 2000,
+       "depart_time": "2027-03-29 21:40",
+       "arrive_time": "2027-03-31 14:00",
+       "layovers": [
+        {
+         "id": "PKX",
+         "name": "Beijing Daxing International Airport",
+         "duration": 1215,
+         "overnight": false
+        }
+       ],
+       "legs": [
+        {
+         "from": "AMS",
+         "to": "PKX",
+         "flight": "CZ 346",
+         "airline": "China Southern"
+        },
+        {
+         "from": "PKX",
+         "to": "HND",
+         "flight": "CZ 647",
+         "airline": "China Southern"
+        }
+       ],
+       "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTI5agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMTZqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ"
+      },
+      "price": 1186,
+      "airlines": [
+       "Finnair"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/AY.png",
+      "stops": 1,
+      "duration": 1090,
+      "depart_time": "2027-03-29 11:55",
+      "arrive_time": "2027-03-30 13:05",
+      "layovers": [
+       {
+        "id": "HEL",
+        "name": "Helsinki Airport",
+        "duration": 150,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "HEL",
+        "flight": "AY 1302",
+        "airline": "Finnair"
+       },
+       {
+        "from": "HEL",
+        "to": "NRT",
+        "flight": "AY 73",
+        "airline": "Finnair"
+       }
+      ],
+      "checked": "2027-01-01T09:14:34+00:00",
+      "return_date": "2027-04-16"
      }
     },
     "cheapest": {
@@ -7405,10 +7478,347 @@
       }
      ]
     }
+   },
+   "premium": {
+    "calendar": {
+     "2027-03-01+14": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTAxagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMTVqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgCcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "price": 1994,
+      "airlines": [
+       "LOT",
+       "Korean Air"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "stops": 2,
+      "duration": 1285,
+      "depart_time": "2027-03-01 10:30",
+      "arrive_time": "2027-03-02 15:55",
+      "layovers": [
+       {
+        "id": "WAW",
+        "name": "Warsaw Chopin Airport",
+        "duration": 170,
+        "overnight": false
+       },
+       {
+        "id": "ICN",
+        "name": "Incheon International Airport",
+        "duration": 175,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "WAW",
+        "flight": "LO 266",
+        "airline": "LOT"
+       },
+       {
+        "from": "WAW",
+        "to": "ICN",
+        "flight": "LO 99",
+        "airline": "LOT"
+       },
+       {
+        "from": "ICN",
+        "to": "NRT",
+        "flight": "KE 711",
+        "airline": "Korean Air"
+       }
+      ],
+      "checked": "2027-01-01T09:14:34+00:00",
+      "return_date": "2027-03-15"
+     },
+     "2027-03-08+21": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTA4agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMjlqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgCcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "over_limit": {
+       "price": 1606,
+       "airlines": [
+        "LOT"
+       ],
+       "logo": "https://www.gstatic.com/flights/airline_logos/70px/LO.png",
+       "stops": 1,
+       "duration": 2395,
+       "depart_time": "2027-03-08 19:45",
+       "arrive_time": "2027-03-10 19:40",
+       "layovers": [
+        {
+         "id": "WAW",
+         "name": "Warsaw Chopin Airport",
+         "duration": 1505,
+         "overnight": false
+        }
+       ],
+       "legs": [
+        {
+         "from": "AMS",
+         "to": "WAW",
+         "flight": "LO 268",
+         "airline": "LOT"
+        },
+        {
+         "from": "WAW",
+         "to": "NRT",
+         "flight": "LO 79",
+         "airline": "LOT"
+        }
+       ],
+       "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTA4agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMjlqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgCcAGYAQE&tfu=EgIIAQ"
+      },
+      "price": 2020,
+      "airlines": [
+       "SWISS"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+      "stops": 1,
+      "duration": 990,
+      "depart_time": "2027-03-08 09:50",
+      "arrive_time": "2027-03-09 10:20",
+      "layovers": [
+       {
+        "id": "ZRH",
+        "name": "Zurich Airport",
+        "duration": 110,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "ZRH",
+        "flight": "LX 725",
+        "airline": "SWISS"
+       },
+       {
+        "from": "ZRH",
+        "to": "NRT",
+        "flight": "LX 160",
+        "airline": "SWISS"
+       }
+      ],
+      "checked": "2027-01-01T09:14:34+00:00",
+      "return_date": "2027-03-29"
+     }
+    },
+    "cheapest": {
+     "date": "2027-03-01",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTAxagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMTVqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgCcAGYAQE&tfu=EgIIAQ",
+     "level": null,
+     "typical": null,
+     "price": 1994,
+     "airlines": [
+      "LOT",
+      "Korean Air"
+     ],
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+     "stops": 2,
+     "duration": 1285,
+     "depart_time": "2027-03-01 10:30",
+     "arrive_time": "2027-03-02 15:55",
+     "layovers": [
+      {
+       "id": "WAW",
+       "name": "Warsaw Chopin Airport",
+       "duration": 170,
+       "overnight": false
+      },
+      {
+       "id": "ICN",
+       "name": "Incheon International Airport",
+       "duration": 175,
+       "overnight": false
+      }
+     ],
+     "legs": [
+      {
+       "from": "AMS",
+       "to": "WAW",
+       "flight": "LO 266",
+       "airline": "LOT"
+      },
+      {
+       "from": "WAW",
+       "to": "ICN",
+       "flight": "LO 99",
+       "airline": "LOT"
+      },
+      {
+       "from": "ICN",
+       "to": "NRT",
+       "flight": "KE 711",
+       "airline": "Korean Air"
+      }
+     ],
+     "checked": "2027-01-01T09:14:34+00:00",
+     "return_date": "2027-03-15"
+    },
+    "over_limit": {
+     "date": "2027-03-08",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTA4agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMjlqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgCcAGYAQE&tfu=EgIIAQ",
+     "level": null,
+     "typical": null,
+     "over_limit": {
+      "price": 1606,
+      "airlines": [
+       "LOT"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/LO.png",
+      "stops": 1,
+      "duration": 2395,
+      "depart_time": "2027-03-08 19:45",
+      "arrive_time": "2027-03-10 19:40",
+      "layovers": [
+       {
+        "id": "WAW",
+        "name": "Warsaw Chopin Airport",
+        "duration": 1505,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "WAW",
+        "flight": "LO 268",
+        "airline": "LOT"
+       },
+       {
+        "from": "WAW",
+        "to": "NRT",
+        "flight": "LO 79",
+        "airline": "LOT"
+       }
+      ],
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTA4agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMjlqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgCcAGYAQE&tfu=EgIIAQ"
+     },
+     "price": 1606,
+     "airlines": [
+      "LOT"
+     ],
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/LO.png",
+     "stops": 1,
+     "duration": 2395,
+     "depart_time": "2027-03-08 19:45",
+     "arrive_time": "2027-03-10 19:40",
+     "layovers": [
+      {
+       "id": "WAW",
+       "name": "Warsaw Chopin Airport",
+       "duration": 1505,
+       "overnight": false
+      }
+     ],
+     "legs": [
+      {
+       "from": "AMS",
+       "to": "WAW",
+       "flight": "LO 268",
+       "airline": "LOT"
+      },
+      {
+       "from": "WAW",
+       "to": "NRT",
+       "flight": "LO 79",
+       "airline": "LOT"
+      }
+     ],
+     "checked": "2027-01-01T09:14:34+00:00",
+     "return_date": "2027-03-29"
+    }
+   },
+   "business": {
+    "calendar": {
+     "2027-03-01+14": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTAxagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMTVqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgDcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "price": 2591,
+      "airlines": [
+       "China Eastern"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
+      "stops": 1,
+      "duration": 1010,
+      "depart_time": "2027-03-01 20:00",
+      "arrive_time": "2027-03-02 20:50",
+      "layovers": [
+       {
+        "id": "PVG",
+        "name": "Shanghai Pudong International Airport",
+        "duration": 205,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "PVG",
+        "flight": "MU 772",
+        "airline": "China Eastern"
+       },
+       {
+        "from": "PVG",
+        "to": "HND",
+        "flight": "MU 575",
+        "airline": "China Eastern"
+       }
+      ],
+      "checked": "2027-01-01T09:14:34+00:00",
+      "return_date": "2027-03-15"
+     }
+    },
+    "cheapest": {
+     "date": "2027-03-01",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTAxagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMTVqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgDcAGYAQE&tfu=EgIIAQ",
+     "level": null,
+     "typical": null,
+     "price": 2591,
+     "airlines": [
+      "China Eastern"
+     ],
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
+     "stops": 1,
+     "duration": 1010,
+     "depart_time": "2027-03-01 20:00",
+     "arrive_time": "2027-03-02 20:50",
+     "layovers": [
+      {
+       "id": "PVG",
+       "name": "Shanghai Pudong International Airport",
+       "duration": 205,
+       "overnight": false
+      }
+     ],
+     "legs": [
+      {
+       "from": "AMS",
+       "to": "PVG",
+       "flight": "MU 772",
+       "airline": "China Eastern"
+      },
+      {
+       "from": "PVG",
+       "to": "HND",
+       "flight": "MU 575",
+       "airline": "China Eastern"
+      }
+     ],
+     "checked": "2027-01-01T09:14:34+00:00",
+     "return_date": "2027-03-15"
+    },
+    "over_limit": null
    }
   }
  },
- "updated": "2027-01-01T09:07:17+00:00",
+ "updated": "2027-01-01T09:14:34+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
