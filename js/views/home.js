@@ -28,7 +28,7 @@ function afterHome() {
       <div class="section-head"><div><h2>Cheapest destinations from ${esc(airportLabel(origin))}</h2><p class="small ink2">${TRIP_LENGTH[duration]} round trips in ${CABIN_NAME[cabin].toLowerCase()}, any time in the next six months.</p></div>
         <a class="btn btn-sm" href="#/explore/${origin}/0/${duration}/${cabin}">Explore ${icon("next", "i xs")}</a></div>
       ${cheapest.length ? `<div class="scroller" id="home-cheap">${cheapest.slice(0, 12).map((d, i) => destCard(d, ctx, { actions: false, i })).join("")}</div>`
-        : emptyState("🧭", "Destinations appear after the next scheduled run", `The tracker looks up the cheapest destinations from ${esc(homeAirports().join(", "))} twice a day. Change your home airports in Settings.`)}
+        : emptyState("🧭", "Destinations appear after the next scheduled run", `The tracker looks up the cheapest destinations from ${esc(homeAirports().join(", "))} once a day. Change your home airports in Settings.`)}
     </section>
     <section class="section">
       <div class="section-head"><div><h2>Plan by month</h2><p class="small ink2" id="pm-sub"></p></div></div>

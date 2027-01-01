@@ -13,7 +13,7 @@ function viewTracked(params) {
   return `
   <section class="band band-tight"><div class="wrap">
     <h1>Tracked flights</h1>
-    <p class="sub">Checked automatically twice a day. You get a phone notification (ntfy) when a fare drops ${config.settings.drop_threshold_pct ?? 5}% or more, or below your target.</p>
+    <p class="sub">Checked automatically once a day. You get a notification when a fare drops ${config.settings.drop_threshold_pct ?? 5}% or more, or below your target.</p>
   </div></section>
   <div class="page"><div class="wrap">
     ${trackedTabs(tab)}

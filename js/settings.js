@@ -1,6 +1,6 @@
 // The Settings sheet (deal finder, search budget, live search, GitHub, theme) and the route editor.
 
-const RUNS_PER_DAY = 2; // see .github/workflows/check-flights.yml
+const RUNS_PER_DAY = 1; // see .github/workflows/check-flights.yml
 
 function openSettings() {
   const f = $("#settings-form"), s = config.settings;
