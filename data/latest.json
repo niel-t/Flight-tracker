@@ -1848,30 +1848,39 @@
       "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTA5KAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0yMygBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIAnABmAEB&tfu=EgIIAQ",
       "level": null,
       "typical": null,
-      "price": 1926,
+      "price": 1986,
       "airlines": [
-       "Cathay Pacific"
+       "Austrian",
+       "ANA"
       ],
-      "logo": "https://www.gstatic.com/flights/airline_logos/70px/CX.png",
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
       "stops": 1,
-      "duration": 1010,
-      "depart_time": "2027-02-09 12:20",
-      "arrive_time": "2027-02-10 13:10",
+      "duration": 950,
+      "depart_time": "2027-02-09 07:05",
+      "arrive_time": "2027-02-10 06:55",
+      "layovers": [
+       {
+        "id": "VIE",
+        "name": "Vienna International Airport",
+        "duration": 110,
+        "overnight": false
+       }
+      ],
       "legs": [
        {
         "from": "AMS",
-        "to": "HKG",
-        "flight": "CX 270",
-        "airline": "Cathay Pacific"
+        "to": "VIE",
+        "flight": "OS 320",
+        "airline": "Austrian"
        },
        {
-        "from": "HKG",
-        "to": "NRT",
-        "flight": "CX 526",
-        "airline": "Cathay Pacific"
+        "from": "VIE",
+        "to": "HND",
+        "flight": "NH 206",
+        "airline": "ANA"
        }
       ],
-      "checked": "2026-10-21T18:59:44+00:00",
+      "checked": "2027-01-01T10:14:31+00:00",
       "return_date": "2027-02-23"
      },
      "2027-02-16": {
@@ -2936,7 +2945,46 @@
       "return_date": "2027-03-28"
      }
     },
-    "cheapest": null,
+    "cheapest": {
+     "date": "2027-02-09",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTA5KAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0yMygBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIAnABmAEB&tfu=EgIIAQ",
+     "level": null,
+     "typical": null,
+     "price": 1986,
+     "airlines": [
+      "Austrian",
+      "ANA"
+     ],
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+     "stops": 1,
+     "duration": 950,
+     "depart_time": "2027-02-09 07:05",
+     "arrive_time": "2027-02-10 06:55",
+     "layovers": [
+      {
+       "id": "VIE",
+       "name": "Vienna International Airport",
+       "duration": 110,
+       "overnight": false
+      }
+     ],
+     "legs": [
+      {
+       "from": "AMS",
+       "to": "VIE",
+       "flight": "OS 320",
+       "airline": "Austrian"
+      },
+      {
+       "from": "VIE",
+       "to": "HND",
+       "flight": "NH 206",
+       "airline": "ANA"
+      }
+     ],
+     "checked": "2027-01-01T10:14:31+00:00",
+     "return_date": "2027-02-23"
+    },
     "over_limit": null
    },
    "business": {
@@ -7380,6 +7428,45 @@
       ],
       "checked": "2027-01-01T09:14:34+00:00",
       "return_date": "2027-04-16"
+     },
+     "2027-04-05+17": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA0LTA1agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMjJqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "price": 893,
+      "airlines": [
+       "China Eastern"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
+      "stops": 1,
+      "duration": 1045,
+      "depart_time": "2027-04-05 20:30",
+      "arrive_time": "2027-04-06 20:55",
+      "layovers": [
+       {
+        "id": "PVG",
+        "name": "Shanghai Pudong International Airport",
+        "duration": 205,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "PVG",
+        "flight": "MU 772",
+        "airline": "China Eastern"
+       },
+       {
+        "from": "PVG",
+        "to": "NRT",
+        "flight": "MU 271",
+        "airline": "China Eastern"
+       }
+      ],
+      "checked": "2027-01-01T10:14:31+00:00",
+      "return_date": "2027-04-22"
      }
     },
     "cheapest": {
@@ -7605,6 +7692,80 @@
       ],
       "checked": "2027-01-01T09:14:34+00:00",
       "return_date": "2027-03-29"
+     },
+     "2027-03-15+20": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTE1agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMDRqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgCcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "over_limit": {
+       "price": 2181,
+       "airlines": [
+        "China Southern"
+       ],
+       "logo": "https://www.gstatic.com/flights/airline_logos/70px/CZ.png",
+       "stops": 1,
+       "duration": 1895,
+       "depart_time": "2027-03-15 21:40",
+       "arrive_time": "2027-03-17 13:15",
+       "layovers": [
+        {
+         "id": "CAN",
+         "name": "Guangzhou Baiyun International Airport",
+         "duration": 970,
+         "overnight": false
+        }
+       ],
+       "legs": [
+        {
+         "from": "AMS",
+         "to": "CAN",
+         "flight": "CZ 308",
+         "airline": "China Southern"
+        },
+        {
+         "from": "CAN",
+         "to": "NRT",
+         "flight": "CZ 8101",
+         "airline": "China Southern"
+        }
+       ],
+       "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTE1agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMDRqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgCcAGYAQE&tfu=EgIIAQ"
+      },
+      "price": 2293,
+      "airlines": [
+       "Finnair",
+       "JAL"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "stops": 1,
+      "duration": 1145,
+      "depart_time": "2027-03-15 11:20",
+      "arrive_time": "2027-03-16 14:25",
+      "layovers": [
+       {
+        "id": "HEL",
+        "name": "Helsinki Airport",
+        "duration": 165,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "HEL",
+        "flight": "AY 1302",
+        "airline": "Finnair"
+       },
+       {
+        "from": "HEL",
+        "to": "HND",
+        "flight": "JL 48",
+        "airline": "JAL"
+       }
+      ],
+      "checked": "2027-01-01T10:14:31+00:00",
+      "return_date": "2027-04-04"
      }
     },
     "cheapest": {
@@ -7773,6 +7934,45 @@
       ],
       "checked": "2027-01-01T09:14:34+00:00",
       "return_date": "2027-03-15"
+     },
+     "2027-03-08+21": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTA4agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMjlqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgDcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "price": 2591,
+      "airlines": [
+       "China Eastern"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
+      "stops": 1,
+      "duration": 1010,
+      "depart_time": "2027-03-08 20:00",
+      "arrive_time": "2027-03-09 20:50",
+      "layovers": [
+       {
+        "id": "PVG",
+        "name": "Shanghai Pudong International Airport",
+        "duration": 205,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "PVG",
+        "flight": "MU 772",
+        "airline": "China Eastern"
+       },
+       {
+        "from": "PVG",
+        "to": "HND",
+        "flight": "MU 575",
+        "airline": "China Eastern"
+       }
+      ],
+      "checked": "2027-01-01T10:14:31+00:00",
+      "return_date": "2027-03-29"
      }
     },
     "cheapest": {
@@ -7818,7 +8018,7 @@
    }
   }
  },
- "updated": "2027-01-01T09:14:34+00:00",
+ "updated": "2027-01-01T10:14:31+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
