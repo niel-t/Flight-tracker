@@ -1191,15 +1191,23 @@
        650,
        1050
       ],
-      "price": 763,
+      "price": 765,
       "airlines": [
        "Korean Air"
       ],
       "logo": "https://www.gstatic.com/flights/airline_logos/70px/KE.png",
       "stops": 1,
-      "duration": 1810,
+      "duration": 1825,
       "depart_time": "2027-02-06 20:55",
-      "arrive_time": "2027-02-08 11:05",
+      "arrive_time": "2027-02-08 11:20",
+      "layovers": [
+       {
+        "id": "ICN",
+        "name": "Incheon International Airport",
+        "duration": 970,
+        "overnight": false
+       }
+      ],
       "legs": [
        {
         "from": "AMS",
@@ -1208,13 +1216,13 @@
         "airline": "Korean Air"
        },
        {
-        "from": "GMP",
-        "to": "HND",
-        "flight": "KE 2101",
+        "from": "ICN",
+        "to": "NRT",
+        "flight": "KE 701",
         "airline": "Korean Air"
        }
       ],
-      "checked": "2026-10-24T12:57:36+00:00",
+      "checked": "2027-01-02T12:09:53+00:00",
       "return_date": "2027-02-20"
      },
      "2027-02-13": {
@@ -1589,7 +1597,48 @@
       "return_date": "2027-03-28"
      }
     },
-    "cheapest": null,
+    "cheapest": {
+     "date": "2027-02-06",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhopEgoyMDI3LTAyLTA2KAFqBwgBEgNBTVNyBwgBEgNOUlRyBwgBEgNITkQaKRIKMjAyNy0wMi0yMCgBagcIARIDTlJUagcIARIDSE5EcgcIARIDQU1TQAFIAXABmAEB&tfu=EgIIAQ",
+     "level": "typical",
+     "typical": [
+      650,
+      1050
+     ],
+     "price": 765,
+     "airlines": [
+      "Korean Air"
+     ],
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/KE.png",
+     "stops": 1,
+     "duration": 1825,
+     "depart_time": "2027-02-06 20:55",
+     "arrive_time": "2027-02-08 11:20",
+     "layovers": [
+      {
+       "id": "ICN",
+       "name": "Incheon International Airport",
+       "duration": 970,
+       "overnight": false
+      }
+     ],
+     "legs": [
+      {
+       "from": "AMS",
+       "to": "ICN",
+       "flight": "KE 926",
+       "airline": "Korean Air"
+      },
+      {
+       "from": "ICN",
+       "to": "NRT",
+       "flight": "KE 701",
+       "airline": "Korean Air"
+      }
+     ],
+     "checked": "2027-01-02T12:09:53+00:00",
+     "return_date": "2027-02-20"
+    },
     "over_limit": null
    },
    "premium": {
@@ -7467,6 +7516,45 @@
       ],
       "checked": "2027-01-01T10:14:31+00:00",
       "return_date": "2027-04-22"
+     },
+     "2027-04-12+16": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTA0LTEyagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMjhqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgBcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "price": 899,
+      "airlines": [
+       "China Southern"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/CZ.png",
+      "stops": 1,
+      "duration": 1070,
+      "depart_time": "2027-04-12 13:20",
+      "arrive_time": "2027-04-13 14:10",
+      "layovers": [
+       {
+        "id": "CAN",
+        "name": "Guangzhou Baiyun International Airport",
+        "duration": 165,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "CAN",
+        "flight": "CZ 308",
+        "airline": "China Southern"
+       },
+       {
+        "from": "CAN",
+        "to": "KIX",
+        "flight": "CZ 389",
+        "airline": "China Southern"
+       }
+      ],
+      "checked": "2027-01-02T12:09:53+00:00",
+      "return_date": "2027-04-28"
      }
     },
     "cheapest": {
@@ -7766,6 +7854,91 @@
       ],
       "checked": "2027-01-01T10:14:31+00:00",
       "return_date": "2027-04-04"
+     },
+     "2027-03-22+19": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTIyagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMTBqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgCcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "over_limit": {
+       "price": 2182,
+       "airlines": [
+        "China Southern"
+       ],
+       "logo": "https://www.gstatic.com/flights/airline_logos/70px/CZ.png",
+       "stops": 1,
+       "duration": 1915,
+       "depart_time": "2027-03-22 21:40",
+       "arrive_time": "2027-03-24 13:35",
+       "layovers": [
+        {
+         "id": "CAN",
+         "name": "Guangzhou Baiyun International Airport",
+         "duration": 1010,
+         "overnight": false
+        }
+       ],
+       "legs": [
+        {
+         "from": "AMS",
+         "to": "CAN",
+         "flight": "CZ 308",
+         "airline": "China Southern"
+        },
+        {
+         "from": "CAN",
+         "to": "HND",
+         "flight": "CZ 385",
+         "airline": "China Southern"
+        }
+       ],
+       "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTIyagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMTBqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgCcAGYAQE&tfu=EgIIAQ"
+      },
+      "price": 2282,
+      "airlines": [
+       "Cathay Pacific"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/CX.png",
+      "stops": 2,
+      "duration": 1230,
+      "depart_time": "2027-03-22 12:20",
+      "arrive_time": "2027-03-23 16:50",
+      "layovers": [
+       {
+        "id": "HKG",
+        "name": "Hong Kong International Airport",
+        "duration": 165,
+        "overnight": false
+       },
+       {
+        "id": "TPE",
+        "name": "Taiwan Taoyuan International Airport",
+        "duration": 65,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "HKG",
+        "flight": "CX 270",
+        "airline": "Cathay Pacific"
+       },
+       {
+        "from": "HKG",
+        "to": "TPE",
+        "flight": "CX 450",
+        "airline": "Cathay Pacific"
+       },
+       {
+        "from": "TPE",
+        "to": "NRT",
+        "flight": "CX 450",
+        "airline": "Cathay Pacific"
+       }
+      ],
+      "checked": "2027-01-02T12:09:53+00:00",
+      "return_date": "2027-04-10"
      }
     },
     "cheapest": {
@@ -7973,27 +8146,66 @@
       ],
       "checked": "2027-01-01T10:14:31+00:00",
       "return_date": "2027-03-29"
+     },
+     "2027-03-15+20": {
+      "status": "ok",
+      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTE1agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMDRqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgDcAGYAQE&tfu=EgIIAQ",
+      "level": null,
+      "typical": null,
+      "price": 2583,
+      "airlines": [
+       "China Eastern"
+      ],
+      "logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
+      "stops": 1,
+      "duration": 1020,
+      "depart_time": "2027-03-15 20:00",
+      "arrive_time": "2027-03-16 21:00",
+      "layovers": [
+       {
+        "id": "PVG",
+        "name": "Shanghai Pudong International Airport",
+        "duration": 235,
+        "overnight": false
+       }
+      ],
+      "legs": [
+       {
+        "from": "AMS",
+        "to": "PVG",
+        "flight": "MU 772",
+        "airline": "China Eastern"
+       },
+       {
+        "from": "PVG",
+        "to": "KIX",
+        "flight": "MU 729",
+        "airline": "China Eastern"
+       }
+      ],
+      "checked": "2027-01-02T12:09:53+00:00",
+      "return_date": "2027-04-04"
      }
     },
     "cheapest": {
-     "date": "2027-03-01",
-     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTAxagcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDMtMTVqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgDcAGYAQE&tfu=EgIIAQ",
+     "date": "2027-03-15",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=EUR&tfs=CBwQAhowEgoyMDI3LTAzLTE1agcIARIDQU1TcgcIARIDTlJUcgcIARIDSE5EcgcIARIDS0lYGjASCjIwMjctMDQtMDRqBwgBEgNOUlRqBwgBEgNITkRqBwgBEgNLSVhyBwgBEgNBTVNAAUgDcAGYAQE&tfu=EgIIAQ",
      "level": null,
      "typical": null,
-     "price": 2591,
+     "price": 2583,
      "airlines": [
       "China Eastern"
      ],
      "logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
      "stops": 1,
-     "duration": 1010,
-     "depart_time": "2027-03-01 20:00",
-     "arrive_time": "2027-03-02 20:50",
+     "duration": 1020,
+     "depart_time": "2027-03-15 20:00",
+     "arrive_time": "2027-03-16 21:00",
      "layovers": [
       {
        "id": "PVG",
        "name": "Shanghai Pudong International Airport",
-       "duration": 205,
+       "duration": 235,
        "overnight": false
       }
      ],
@@ -8006,19 +8218,19 @@
       },
       {
        "from": "PVG",
-       "to": "HND",
-       "flight": "MU 575",
+       "to": "KIX",
+       "flight": "MU 729",
        "airline": "China Eastern"
       }
      ],
-     "checked": "2027-01-01T09:14:34+00:00",
-     "return_date": "2027-03-15"
+     "checked": "2027-01-02T12:09:53+00:00",
+     "return_date": "2027-04-04"
     },
     "over_limit": null
    }
   }
  },
- "updated": "2027-01-01T10:14:31+00:00",
+ "updated": "2027-01-02T12:09:53+00:00",
  "source": "Google Flights (SerpApi)",
  "demo": false,
  "currency": "EUR"
